@@ -8,6 +8,11 @@ Makes animated people and animals for games seen from above. One settings file p
 
 *The village in the second picture comes from another project. The people, animals and their shadows come from this studio.*
 
+## Read this too
+- **[GUIDE.md](GUIDE.md)**: how to make rich, immersive assets in the style you are after, and screens, sounds and moments that make players feel something. With checklists.
+- **[SOURCES.md](SOURCES.md)**: everything we learned from, sorted by question. Go there when the studio doesn't get something right.
+- Working with an AI assistant? It finds its instructions in [AGENTS.md](AGENTS.md).
+
 ## What you need
 - **Blender 5.2**: https://www.blender.org/download/
 - **Python 3.11 or newer**
