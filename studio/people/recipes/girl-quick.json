@@ -1,0 +1,10 @@
+{
+ "about": "girl, the way the game needs it: in a hurry",
+ "from": "girl",
+ "walk": {
+  "s0_jog": 1
+ },
+ "clips": [
+  "walk"
+ ]
+}

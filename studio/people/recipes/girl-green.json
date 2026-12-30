@@ -1,0 +1,110 @@
+{
+ "about": "Boy of about eleven, short dark hair, short moss-green tunic. Springy, quick step. (The file keeps its old name for the game.)",
+ "body": {
+  "gender": 0.85,
+  "age": 0.2,
+  "muscle": 0.5,
+  "weight": 0.42,
+  "height": 0.56,
+  "proportions": 0.6,
+  "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+  "hair": "short02/short02.mhclo",
+  "face": {
+   "head/head-invertedtriangular": 0.6,
+   "ears/ear-wing-incr": 0.9,
+   "ears/ear-scale-incr": 0.3,
+   "nose/nose-point-up": 0.3,
+   "cheek/cheek-volume-decr": 0.4,
+   "chin/chin-triangle": 0.4
+  }
+ },
+ "hair_color": [
+  0.13,
+  0.075,
+  0.045
+ ],
+ "hair_length": 0.036,
+ "wear": {
+  "tunic": {
+   "hem": 0.47,
+   "sleeve": 0.2,
+   "flare": 0.065,
+   "loose": 0.018,
+   "cloth": "linen",
+   "color": [
+    0.66,
+    0.6,
+    0.47
+   ],
+   "val": 1.0,
+   "band": [
+    0.13,
+    0.2,
+    0.33
+   ]
+  },
+  "belt": {
+   "kind": "cord",
+   "buckle": "none",
+   "color": [
+    0.2,
+    0.12,
+    0.06
+   ]
+  },
+  "boots": 0.09
+ },
+ "clips": [
+  "walk",
+  "basket"
+ ],
+ "basket_color": [
+  0.42,
+  0.12,
+  0.04
+ ],
+ "basket_size": 0.76,
+ "walk": {
+  "bouncyleft_fw": 0.6,
+  "s4_fast_walk": 0.4
+ },
+ "carry_walk": {
+  "s3_normal_walk": 0.7,
+  "heavyset_fw": 0.3
+ },
+ "look": "a lively boy of about eleven in a small Mediterranean river town long ago. Olive skin, freckles, grey-green eyes, short tousled dark brown hair. Short knee-length tunic of light cream linen with a dark blue woven band at the hem, a big darned patch on the chest, sleeves let out, dusty. No belt: a real one is added later, leave plain cloth at the waist. Bare scratched knees and shins, worn brown leather ankle shoes.",
+ "basket_way": "low",
+ "dye": {
+  "Boots": {
+   "hue": [
+    0,
+    45
+   ],
+   "to": 30,
+   "sat": 0.8,
+   "val": 1.35
+  }
+ },
+ "locks": {
+  "n": 420,
+  "lift": 1.5,
+  "wild": 0.8,
+  "length": 1.6
+ },
+ "basket_twist": 0.6,
+ "basket_late": 0.2,
+ "carry_pace": 1.12,
+ "basket_up": -0.135,
+ "basket_fore": 0.02,
+ "elbow": 0.75,
+ "gaze": [
+  6,
+  -20
+ ],
+ "gaze_basket": [
+  12,
+  6
+ ],
+ "swing": 1.8,
+ "rock": 2.5
+}

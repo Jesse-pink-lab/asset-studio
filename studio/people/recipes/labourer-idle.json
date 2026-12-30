@@ -1,0 +1,16 @@
+{
+ "about": "labourer standing about",
+ "from": "labourer",
+ "clips": [
+  "idle"
+ ],
+ "idle": "neutral_id",
+ "draw": {
+  "idle": 12
+ },
+ "stoop": [
+  -7,
+  0,
+  18
+ ]
+}

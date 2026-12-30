@@ -1,0 +1,16 @@
+{
+ "about": "old-farmer standing about",
+ "from": "old-farmer",
+ "clips": [
+  "idle"
+ ],
+ "idle": "neutral_id",
+ "draw": {
+  "idle": 12
+ },
+ "stoop": [
+  -14,
+  0,
+  40
+ ]
+}

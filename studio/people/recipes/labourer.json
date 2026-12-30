@@ -1,0 +1,62 @@
+{
+ "about": "Young labourer in a short tunic. Carries a sack, and hammers.",
+ "body": {
+  "gender": 1.0,
+  "age": 0.42,
+  "muscle": 0.7,
+  "weight": 0.45,
+  "height": 0.52,
+  "proportions": 0.65,
+  "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+  "hair": "short02/short02.mhclo",
+  "face": {
+   "head/head-rectangular": 0.5,
+   "chin/chin-width-incr": 0.6,
+   "chin/chin-cleft-incr": 0.6,
+   "nose/nose-width2-incr": 0.4,
+   "ears/ear-wing-incr": 0.4,
+   "mouth/mouth-lowerlip-volume-incr": 0.4
+  }
+ },
+ "wear": {
+  "tunic": {
+   "hem": 0.47,
+   "sleeve": 0.21,
+   "flare": 0.085,
+   "cloth": "linen",
+   "color": [
+    0.5,
+    0.22,
+    0.08
+   ],
+   "val": 1.05,
+   "stiff": 0.35,
+   "cuff": -0.012
+  },
+  "pouch": {},
+  "belt": {
+   "kind": "leather",
+   "buckle": "iron",
+   "tail": 1
+  },
+  "boots": 0.125
+ },
+ "clips": [
+  "carry",
+  "hammer"
+ ],
+ "look": "a strong young labourer of about twenty-five in a small Mediterranean river town long ago. Tanned face with short stubble, short dark brown hair. Short-sleeved knee-length tunic of russet-brown coarse wool, faded on the shoulders, side seams and thick stitching visible, sawdust and mud marks. No belt: a real one is added later, leave plain cloth at the waist. Bare tanned arms and lower legs with small scratches, brown leather ankle boots. Brows drawn together in concentration, narrowed eyes, firm jaw.",
+ "cell": 250,
+ "walk": {
+  "s3_normal_walk": 1
+ },
+ "carry_walk": {
+  "heavyset_fw": 0.4,
+  "s3_slow_walk": 0.6
+ },
+ "hair_color": [
+  0.2,
+  0.12,
+  0.07
+ ]
+}

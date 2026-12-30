@@ -1,0 +1,103 @@
+{
+ "about": "raider: atk_cleave_2",
+ "from": "raider",
+ "clips": [
+  "take"
+ ],
+ "wear": {
+  "tunic": {
+   "hem": 0.5,
+   "sleeve": 0.3,
+   "flare": 0.075,
+   "loose": 0.02,
+   "cloth": "wool",
+   "color": [
+    0.17,
+    0.15,
+    0.09
+   ],
+   "sat": 0.6,
+   "stiff": 0.6,
+   "cuff": 0.0
+  },
+  "cape": {
+   "cloth": "wool",
+   "color": [
+    0.17,
+    0.13,
+    0.1
+   ],
+   "sat": 0.4,
+   "length": 0.42,
+   "fur": [
+    0.2,
+    0.17,
+    0.14
+   ]
+  },
+  "beard": {
+   "length": 0.085,
+   "color": [
+    0.24,
+    0.1,
+    0.04
+   ]
+  },
+  "belt": {
+   "kind": "leather",
+   "buckle": "iron",
+   "tail": 1
+  },
+  "braies": true,
+  "boots": 0.25
+ },
+ "take": {
+  "name": "atk_cleave_2",
+  "mirror": false,
+  "from": 0.0,
+  "to": 2.267,
+  "warp": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.4348,
+    0.5
+   ],
+   [
+    0.6348,
+    0.5633
+   ],
+   [
+    0.8784,
+    1.1333
+   ],
+   [
+    0.9284,
+    1.2667
+   ],
+   [
+    1.1484,
+    1.3167
+   ],
+   [
+    1.9084,
+    2.2667
+   ]
+  ],
+  "hit": 0.878,
+  "lead": true
+ },
+ "frames": {
+  "take": 58
+ },
+ "tools": {
+  "take": [
+   "axe"
+  ]
+ },
+ "draw": {
+  "take": 18
+ }
+}

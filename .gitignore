@@ -1,0 +1,7 @@
+output/
+vendor/
+__pycache__/
+*.pyc
+*.blend
+*.blend1
+.DS_Store

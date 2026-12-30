@@ -1,0 +1,10 @@
+{
+ "about": "raider-captain, the way the game needs it: in a hurry",
+ "from": "raider-captain",
+ "walk": {
+  "s3_fast_walk": 1
+ },
+ "clips": [
+  "walk"
+ ]
+}

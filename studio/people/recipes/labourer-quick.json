@@ -1,0 +1,14 @@
+{
+ "about": "labourer, the way the game needs it: in a hurry",
+ "from": "labourer",
+ "walk": {
+  "s3_fast_walk": 1
+ },
+ "carry_walk": {
+  "s10_fast_walk": 1
+ },
+ "clips": [
+  "walk",
+  "carry"
+ ]
+}

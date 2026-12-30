@@ -1,0 +1,119 @@
+{
+ "about": "The captain: bearded, iron helmet, fur collar, long dark cape, sword.",
+ "body": {
+  "gender": 1.0,
+  "age": 0.66,
+  "muscle": 0.85,
+  "weight": 0.62,
+  "height": 0.66,
+  "proportions": 0.6,
+  "skin": "middleage_caucasian_male/middleage_caucasian_male.mhmat",
+  "hair": "short04/short04.mhclo",
+  "face": {
+   "head/head-square": 0.8,
+   "head/head-scale-horiz-incr": 0.35,
+   "chin/chin-width-incr": 0.8,
+   "chin/chin-prominent-incr": 0.5,
+   "nose/nose-width1-incr": 0.6,
+   "nose/nose-curve-convex": 0.5,
+   "forehead/forehead-trans-forward": 0.6,
+   "neck/neck-scale-horiz-incr": 0.5
+  }
+ },
+ "wear": {
+  "tunic": {
+   "hem": 0.46,
+   "sleeve": 0.42,
+   "flare": 0.085,
+   "loose": 0.024,
+   "cloth": "wool",
+   "color": [
+    0.36,
+    0.07,
+    0.05
+   ],
+   "sat": 0.5,
+   "band": [
+    0.85,
+    0.58,
+    0.18
+   ],
+   "stiff": 0.9,
+   "cuff": 0.0,
+   "folds": [
+    10,
+    0.03
+   ],
+   "mass": 0.4
+  },
+  "cape": {
+   "cloth": "wool",
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "sat": 0.3,
+   "length": 1.06,
+   "fur": [
+    0.1,
+    0.06,
+    0.035
+   ],
+   "flat": 1.06,
+   "round_for": [
+    "walk"
+   ],
+   "round": 122,
+   "skew": -0.15,
+   "round_length": 1.28
+  },
+  "helmet": {},
+  "beard": {
+   "length": 0.07,
+   "color": [
+    0.16,
+    0.075,
+    0.03
+   ]
+  },
+  "scabbard": {},
+  "boots": 0.275
+ },
+ "tools": {
+  "walk": [
+   "shield"
+  ],
+  "strike": [
+   "sword",
+   "shield"
+  ]
+ },
+ "clips": [
+  "walk",
+  "strike"
+ ],
+ "look": "a feared raider captain of about fifty from the northern hills, long ago. Broad scarred weathered face, brows drawn together in concentration, narrowed eyes, firm jaw, pale eyes, brown stubble (a full beard is added later). Conical iron helmet with brass rim and nose guard, dents and scratches in the metal. Heavy knee-length tunic of dark blood-red wool with a wide golden-yellow woven border with an angular knot pattern at the hem and cuffs. Wide heavy wool cape behind in dark slate blue, falling from the fur collar to the calves in only four or five broad uneven folds with strong light and dark between them, a hand-wide woven border of dull gold and rust along the lower edge, worn and muddy. No belt: a real one is added later, leave plain cloth at the waist. Bare lower legs, heavy dark leather ankle boots with straps. The skirt of the tunic falls in soft folds from the waist, and the woven border follows the wavy lower edge exactly.",
+ "cell": 310,
+ "walk": {
+  "strutting_fw": 0.85,
+  "proud_fw": 0.15
+ },
+ "dye": {
+  "Boots": {
+   "hue": [
+    0,
+    45
+   ],
+   "to": 16,
+   "sat": 0.8,
+   "val": 0.72
+  }
+ },
+ "elbow": 0.7,
+ "gaze": [
+  10,
+  -9
+ ],
+ "rock": 3
+}

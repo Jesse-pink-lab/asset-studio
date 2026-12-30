@@ -1,0 +1,67 @@
+{
+ "about": "townswoman talking",
+ "from": "woman-basket",
+ "clips": [
+  "take"
+ ],
+ "wear": {
+  "tunic": {
+   "hem": 0.115,
+   "sleeve": 0.42,
+   "flare": 0.145,
+   "loose": 0.017,
+   "cloth": "linen",
+   "color": [
+    0.16,
+    0.3,
+    0.36
+   ],
+   "apron": [
+    0.62,
+    0.54,
+    0.4
+   ],
+   "val": 1.0,
+   "stiff": 1.0,
+   "folds": [
+    11,
+    0.026
+   ],
+   "shrink": 0,
+   "mass": 0.38
+  },
+  "veil": {
+   "color": [
+    0.8,
+    0.72,
+    0.58
+   ],
+   "sat": 0.5,
+   "val": 1.0,
+   "face": 58,
+   "length": 0.1
+  },
+  "belt": {
+   "kind": "leather",
+   "buckle": "none",
+   "tail": 1
+  },
+  "boots": 0.1
+ },
+ "take": {
+  "name": "talk_woman_1",
+  "mirror": false,
+  "from": 0.4,
+  "to": 4.4,
+  "hit": 0
+ },
+ "frames": {
+  "take": 81
+ },
+ "draw": {
+  "take": 9
+ },
+ "tools": {
+  "take": []
+ }
+}

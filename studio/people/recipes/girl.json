@@ -1,0 +1,113 @@
+{
+ "about": "Child of about nine. Walks, and carries a small basket.",
+ "body": {
+  "gender": 0.2,
+  "age": 0.16,
+  "muscle": 0.45,
+  "weight": 0.5,
+  "height": 0.5,
+  "proportions": 0.6,
+  "skin": "middleage_caucasian_female/middleage_caucasian_female.mhmat",
+  "hair": "braid01/braid01.mhclo",
+  "face": {
+   "head/head-round": 0.4,
+   "cheek/cheek-volume-incr": 0.4,
+   "nose/nose-scale-vert-decr": 0.5,
+   "nose/nose-point-up": 0.5,
+   "nose/nose-volume-decr": 0.4,
+   "chin/chin-height-decr": 0.5
+  }
+ },
+ "wear": {
+  "tunic": {
+   "hem": 0.36,
+   "sleeve": 0.21,
+   "flare": 0.07,
+   "loose": 0.016,
+   "cloth": "linen",
+   "color": [
+    0.74,
+    0.5,
+    0.16
+   ],
+   "band": [
+    0.55,
+    0.12,
+    0.06
+   ],
+   "val": 1.05
+  },
+  "belt": {
+   "kind": "sash",
+   "buckle": "none",
+   "color": [
+    0.4,
+    0.09,
+    0.055
+   ]
+  },
+  "boots": 0.105
+ },
+ "clips": [
+  "walk",
+  "basket"
+ ],
+ "basket_color": [
+  0.35,
+  0.3,
+  0.05
+ ],
+ "look": "a cheerful girl of about nine in a small Mediterranean river town long ago. Freckled tanned face, brown eyes, dark brown braided hair with a thin red ribbon. Plain knee-to-shin tunic dress of straw-yellow wool, a red woven band at the hem, small mended tear, grass stains. No belt: a real one is added later, leave plain cloth at the waist. Worn brown leather ankle shoes.",
+ "walk": {
+  "elated_fw": 0.7,
+  "s3_fast_walk": 0.3
+ },
+ "carry_walk": {
+  "s1_slow_walk": 0.5,
+  "s3_normal_walk": 0.3,
+  "neutral_fw": 0.2
+ },
+ "basket_size": 0.7,
+ "hair_style": "braid",
+ "hair_color": [
+  0.2,
+  0.11,
+  0.06
+ ],
+ "basket_way": "lug",
+ "dye": {
+  "Tunic": {
+   "hue": [
+    26,
+    58
+   ],
+   "to": 70,
+   "sat": 0.5,
+   "val": 0.74
+  },
+  "Boots": {
+   "hue": [
+    0,
+    45
+   ],
+   "to": 14,
+   "sat": 1.15,
+   "val": 1.05
+  }
+ },
+ "basket_twist": 0.9,
+ "basket_late": 1.6,
+ "carry_pace": 1,
+ "hand_out": 7,
+ "elbow": 0.85,
+ "hand_fore": 12,
+ "gaze": [
+  7,
+  20
+ ],
+ "gaze_basket": [
+  6,
+  8
+ ],
+ "swing": 0.7
+}

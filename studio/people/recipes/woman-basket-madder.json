@@ -1,0 +1,125 @@
+{
+ "about": "Stout older townswoman, long shawl over head and shoulders, madder red gown. Heavy, slow step.",
+ "body": {
+  "gender": 0.0,
+  "age": 0.78,
+  "muscle": 0.5,
+  "weight": 0.82,
+  "height": 0.38,
+  "proportions": 0.35,
+  "skin": "middleage_caucasian_female/middleage_caucasian_female.mhmat",
+  "hair": "short02/short02.mhclo",
+  "face": {
+   "head/head-round": 0.8,
+   "head/head-fat-incr": 0.7,
+   "nose/nose-volume-incr": 0.7,
+   "nose/nose-point-width-incr": 0.6,
+   "neck/neck-double-incr": 0.7,
+   "mouth/mouth-angles-down": 0.4,
+   "chin/chin-width-incr": 0.5
+  }
+ },
+ "hips": 1.14,
+ "waist": 1.12,
+ "wear": {
+  "tunic": {
+   "hem": 0.12,
+   "sleeve": 0.43,
+   "flare": 0.125,
+   "loose": 0.02,
+   "cloth": "wool",
+   "color": [
+    0.17,
+    0.075,
+    0.13
+   ],
+   "val": 1.0,
+   "apron": [
+    0.3,
+    0.24,
+    0.17
+   ],
+   "stiff": 1.6,
+   "folds": [
+    9,
+    0.022
+   ],
+   "shrink": 0,
+   "mass": 0.42
+  },
+  "veil": {
+   "cloth": "wool",
+   "color": [
+    0.42,
+    0.34,
+    0.25
+   ],
+   "val": 1.0,
+   "sat": 0.6,
+   "face": 62,
+   "length": 0.24,
+   "brow": 0.036
+  },
+  "belt": {
+   "kind": "cord",
+   "buckle": "none",
+   "color": [
+    0.36,
+    0.29,
+    0.19
+   ]
+  },
+  "boots": 0.12
+ },
+ "clips": [
+  "walk",
+  "basket"
+ ],
+ "basket_color": [
+  0.3,
+  0.34,
+  0.1
+ ],
+ "walk": {
+  "heavyset_fw": 0.85,
+  "s0_slow_walk": 0.15
+ },
+ "carry_walk": {
+  "heavyset_fw": 0.5,
+  "monk_fw": 0.5
+ },
+ "stoop": [
+  4,
+  0,
+  11
+ ],
+ "look": "a strong stout townswoman of about sixty-five in a small Mediterranean river town long ago. Deeply lined sunburnt round face, grey hair at the brow, light eyes. A wide coarse brown-grey wool shawl over head and shoulders with a frayed fringe. Long heavy gown of deep plum-violet wool, the skirt falling in a few broad folds to the hem, faded at the shoulders, with visible seams. Dark grey-brown work apron, patched twice, with soot marks. No belt: a real one is added later, leave plain cloth at the waist. Dark leather shoes.",
+ "basket_way": "low",
+ "dye": {
+  "Boots": {
+   "hue": [
+    0,
+    45
+   ],
+   "to": 25,
+   "sat": 0.5,
+   "val": 0.7
+  }
+ },
+ "basket_twist": 0.4,
+ "basket_late": 1.2,
+ "carry_pace": 1.05,
+ "sway": 0.02,
+ "basket_up": -0.165,
+ "basket_fore": 0.02,
+ "gaze": [
+  9,
+  4
+ ],
+ "gaze_basket": [
+  2,
+  -10
+ ],
+ "rock": 6,
+ "swing": 1.25
+}

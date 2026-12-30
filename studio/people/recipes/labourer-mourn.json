@@ -1,0 +1,47 @@
+{
+ "about": "labourer kneeling, the morning after",
+ "from": "labourer",
+ "clips": [
+  "take"
+ ],
+ "wear": {
+  "tunic": {
+   "hem": 0.47,
+   "sleeve": 0.21,
+   "flare": 0.085,
+   "cloth": "linen",
+   "color": [
+    0.5,
+    0.22,
+    0.08
+   ],
+   "val": 1.05,
+   "stiff": 0.35,
+   "cuff": -0.012
+  },
+  "pouch": {},
+  "belt": {
+   "kind": "leather",
+   "buckle": "iron",
+   "tail": 1
+  },
+  "boots": 0.125,
+  "braies": true
+ },
+ "take": {
+  "name": "kneel_0",
+  "mirror": false,
+  "from": 0.5,
+  "to": 4.3,
+  "hit": 0
+ },
+ "frames": {
+  "take": 77
+ },
+ "draw": {
+  "take": 6
+ },
+ "tools": {
+  "take": []
+ }
+}

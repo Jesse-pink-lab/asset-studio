@@ -1,0 +1,70 @@
+{
+ "about": "Townsman on the wall: iron cap, quilted coat, round shield, sword.",
+ "body": {
+  "gender": 1.0,
+  "age": 0.46,
+  "muscle": 0.72,
+  "weight": 0.5,
+  "height": 0.56,
+  "proportions": 0.62,
+  "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+  "hair": "short02/short02.mhclo",
+  "face": {
+   "head/head-oval": 0.5,
+   "nose/nose-hump-incr": 0.4,
+   "chin/chin-width-incr": 0.5,
+   "cheek/cheek-bones-incr": 0.4,
+   "forehead/forehead-trans-forward": 0.3
+  }
+ },
+ "wear": {
+  "tunic": {
+   "hem": 0.5,
+   "sleeve": 0.5,
+   "flare": 0.07,
+   "loose": 0.026,
+   "cloth": "linen",
+   "color": [
+    0.55,
+    0.47,
+    0.34
+   ],
+   "sat": 0.6,
+   "stiff": 1.1,
+   "cuff": 0.0,
+   "folds": [
+    10,
+    0.018
+   ],
+   "mass": 0.45
+  },
+  "helmet": {},
+  "scabbard": {},
+  "belt": {
+   "kind": "leather",
+   "buckle": "iron",
+   "tail": 1
+  },
+  "braies": true,
+  "boots": 0.24
+ },
+ "tools": {
+  "walk": [
+   "shield"
+  ],
+  "strike": [
+   "sword",
+   "shield"
+  ]
+ },
+ "clips": [
+  "walk",
+  "strike"
+ ],
+ "look": "a townsman of about thirty who stands guard on the wall of a small Mediterranean river town long ago. Tanned honest face, short dark stubble, brows drawn together in concentration, firm jaw. Plain round iron cap with a riveted rim and small dents. Thick quilted coat of undyed cream-coloured linen to the knee with narrow vertical stitched channels, long sleeves, darkened by sweat and rain at neck, cuffs and hem, one patch on the shoulder, thin moss-green edging. No belt: a real one is added later, leave plain cloth at the waist. Brown wool trousers, worn brown leather boots.",
+ "cell": 310,
+ "walk": {
+  "s0_fast_walk": 1
+ },
+ "elbow": 0.7
+}

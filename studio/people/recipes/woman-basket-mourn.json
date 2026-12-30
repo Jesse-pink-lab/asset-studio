@@ -1,0 +1,11 @@
+{
+ "about": "townswoman, head bowed, the morning after",
+ "from": "woman-basket",
+ "clips": [
+  "idle"
+ ],
+ "idle": "depressed_id",
+ "draw": {
+  "idle": 8
+ }
+}

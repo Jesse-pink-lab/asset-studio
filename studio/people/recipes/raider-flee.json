@@ -1,0 +1,11 @@
+{
+ "about": "raider running for his life, axe thrown away",
+ "from": "raider",
+ "clips": [
+  "walk"
+ ],
+ "walk": {
+  "rushed_fr": 1
+ },
+ "tools": {}
+}

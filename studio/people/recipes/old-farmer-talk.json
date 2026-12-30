@@ -1,0 +1,64 @@
+{
+ "about": "old farmer talking",
+ "from": "old-farmer",
+ "clips": [
+  "take"
+ ],
+ "wear": {
+  "tunic": {
+   "hem": 0.4,
+   "sleeve": 0.38,
+   "flare": 0.06,
+   "loose": 0.022,
+   "cloth": "linen",
+   "color": [
+    0.3,
+    0.19,
+    0.105
+   ],
+   "val": 1.0,
+   "sat": 0.5,
+   "shrink": -0.02,
+   "stiff": 0.8
+  },
+  "hat": {
+   "brim": 0.115,
+   "back": 18
+  },
+  "beard": {
+   "length": 0.075,
+   "color": [
+    0.55,
+    0.52,
+    0.47
+   ]
+  },
+  "pouch": {},
+  "belt": {
+   "kind": "cord",
+   "buckle": "none",
+   "color": [
+    0.42,
+    0.33,
+    0.2
+   ]
+  },
+  "boots": 0.105
+ },
+ "take": {
+  "name": "talk_man_3",
+  "mirror": false,
+  "from": 0.6,
+  "to": 4.6,
+  "hit": 0
+ },
+ "frames": {
+  "take": 81
+ },
+ "draw": {
+  "take": 9
+ },
+ "tools": {
+  "take": []
+ }
+}

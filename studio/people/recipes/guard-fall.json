@@ -1,0 +1,73 @@
+{
+ "about": "guard: die_stagger_3",
+ "from": "guard",
+ "clips": [
+  "die"
+ ],
+ "wear": {
+  "tunic": {
+   "hem": 0.5,
+   "sleeve": 0.5,
+   "flare": 0.07,
+   "loose": 0.026,
+   "cloth": "linen",
+   "color": [
+    0.55,
+    0.47,
+    0.34
+   ],
+   "sat": 0.6,
+   "stiff": 1.1,
+   "cuff": 0.0,
+   "folds": [
+    10,
+    0.018
+   ],
+   "mass": 0.45
+  },
+  "helmet": {},
+  "scabbard": {},
+  "belt": {
+   "kind": "leather",
+   "buckle": "iron",
+   "tail": 1
+  },
+  "braies": true,
+  "boots": 0.24
+ },
+ "take": {
+  "name": "die_stagger_3",
+  "mirror": false,
+  "from": 0.0,
+  "to": 3.567,
+  "warp": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.95,
+    1.63
+   ],
+   [
+    1.31,
+    2.13
+   ],
+   [
+    2.5927,
+    3.5667
+   ]
+  ],
+  "hit": 0.95,
+  "lead": false
+ },
+ "frames": {
+  "die": 79
+ },
+ "tools": {
+  "die": []
+ },
+ "draw": {
+  "die": 16
+ }
+}

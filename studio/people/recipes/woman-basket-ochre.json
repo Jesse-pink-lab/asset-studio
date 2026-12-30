@@ -1,0 +1,122 @@
+{
+ "about": "Young townswoman, slim, dark braid, no veil, wide gathered ochre gown with short sleeves, no apron. Quick step.",
+ "body": {
+  "gender": 0.0,
+  "age": 0.42,
+  "muscle": 0.5,
+  "weight": 0.36,
+  "height": 0.56,
+  "proportions": 0.85,
+  "skin": "middleage_caucasian_female/middleage_caucasian_female.mhmat",
+  "hair": "braid01/braid01.mhclo",
+  "face": {
+   "head/head-diamond": 0.5,
+   "cheek/cheek-bones-incr": 0.8,
+   "chin/chin-triangle": 0.6,
+   "nose/nose-width2-decr": 0.5,
+   "mouth/mouth-lowerlip-volume-incr": 0.6,
+   "mouth/mouth-scale-horiz-decr": 0.2
+  }
+ },
+ "hips": 1.02,
+ "waist": 0.8,
+ "hair_style": "braid",
+ "hair_color": [
+  0.085,
+  0.05,
+  0.032
+ ],
+ "wear": {
+  "tunic": {
+   "hem": 0.105,
+   "sleeve": 0.23,
+   "flare": 0.155,
+   "loose": 0.014,
+   "cloth": "linen",
+   "color": [
+    0.62,
+    0.36,
+    0.1
+   ],
+   "val": 1.0,
+   "stiff": 0.7,
+   "folds": [
+    13,
+    0.03
+   ],
+   "band": [
+    0.12,
+    0.16,
+    0.07
+   ],
+   "shrink": 0,
+   "mass": 0.36
+  },
+  "belt": {
+   "kind": "sash",
+   "buckle": "none",
+   "color": [
+    0.09,
+    0.15,
+    0.09
+   ]
+  },
+  "boots": 0.1
+ },
+ "clips": [
+  "walk",
+  "basket"
+ ],
+ "basket_color": [
+  0.42,
+  0.3,
+  0.06
+ ],
+ "walk": {
+  "s10_normal_walk": 0.85,
+  "proud_fw": 0.15
+ },
+ "carry_walk": {
+  "s1_slow_walk": 0.6,
+  "s3_normal_walk": 0.4
+ },
+ "look": "a young townswoman of about twenty-two in a small Mediterranean river town long ago. Olive skin, dark eyebrows, dark eyes, soft oval face, dark brown hair combed back into one long braid, no headwear. Gown of warm ochre-yellow wool to the ankles, short sleeves, the wide skirt falls in deep straight folds from the waist to the hem all the way round, a dark green stitched border at neck and sleeve ends and a broad dark green woven border with a small light pattern along the hem. No apron. No belt: a real one is added later, leave plain cloth at the waist. Bare forearms, simple brown leather shoes.",
+ "basket_way": "hand",
+ "ribbon": [
+  0.07,
+  0.15,
+  0.08
+ ],
+ "dye": {
+  "Boots": {
+   "hue": [
+    0,
+    45
+   ],
+   "to": 12,
+   "sat": 1.1,
+   "val": 0.85
+  }
+ },
+ "basket_twist": 0.7,
+ "basket_late": 2.2,
+ "carry_pace": 1,
+ "sway": 0.012,
+ "basket_up": -0.2,
+ "basket_fore": 0.05,
+ "gaze": [
+  5,
+  -13
+ ],
+ "gaze_basket": [
+  4,
+  16
+ ],
+ "basket_size": 0.78,
+ "hand_out": 3,
+ "hand_fore": 5,
+ "hand_tilt": -6,
+ "hand_calm": 0.85,
+ "swing": 1.4,
+ "rock": 2
+}

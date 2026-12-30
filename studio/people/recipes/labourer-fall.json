@@ -1,0 +1,66 @@
+{
+ "about": "labourer: die_backstep_1",
+ "from": "labourer",
+ "clips": [
+  "die"
+ ],
+ "wear": {
+  "tunic": {
+   "hem": 0.47,
+   "sleeve": 0.21,
+   "flare": 0.085,
+   "cloth": "linen",
+   "color": [
+    0.5,
+    0.22,
+    0.08
+   ],
+   "val": 1.05,
+   "stiff": 0.35,
+   "cuff": -0.012
+  },
+  "pouch": {},
+  "belt": {
+   "kind": "leather",
+   "buckle": "iron",
+   "tail": 1
+  },
+  "boots": 0.125,
+  "braies": true
+ },
+ "take": {
+  "name": "die_backstep_1",
+  "mirror": false,
+  "from": 0.0,
+  "to": 3.533,
+  "warp": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.95,
+    0.6633
+   ],
+   [
+    1.31,
+    1.1633
+   ],
+   [
+    3.4261,
+    3.5333
+   ]
+  ],
+  "hit": 0.95,
+  "lead": false
+ },
+ "frames": {
+  "die": 104
+ },
+ "tools": {
+  "die": []
+ },
+ "draw": {
+  "die": 16
+ }
+}

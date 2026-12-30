@@ -1,0 +1,87 @@
+{
+ "about": "Common raider: bare-headed, shaggy beard, wolf pelt on the shoulders, axe and shield.",
+ "body": {
+  "gender": 1.0,
+  "age": 0.52,
+  "muscle": 0.82,
+  "weight": 0.52,
+  "height": 0.6,
+  "proportions": 0.58,
+  "skin": "middleage_caucasian_male/middleage_caucasian_male.mhmat",
+  "hair": "short04/short04.mhclo",
+  "face": {
+   "head/head-rectangular": 0.5,
+   "nose/nose-width1-incr": 0.5,
+   "chin/chin-prominent-incr": 0.4,
+   "cheek/cheek-bones-incr": 0.6,
+   "forehead/forehead-trans-forward": 0.6,
+   "neck/neck-scale-horiz-incr": 0.4
+  }
+ },
+ "wear": {
+  "tunic": {
+   "hem": 0.5,
+   "sleeve": 0.3,
+   "flare": 0.075,
+   "loose": 0.02,
+   "cloth": "wool",
+   "color": [
+    0.17,
+    0.15,
+    0.09
+   ],
+   "sat": 0.6,
+   "stiff": 0.6,
+   "cuff": 0.0
+  },
+  "cape": {
+   "cloth": "wool",
+   "color": [
+    0.17,
+    0.13,
+    0.1
+   ],
+   "sat": 0.4,
+   "length": 0.42,
+   "fur": [
+    0.2,
+    0.17,
+    0.14
+   ]
+  },
+  "beard": {
+   "length": 0.085,
+   "color": [
+    0.24,
+    0.1,
+    0.04
+   ]
+  },
+  "belt": {
+   "kind": "leather",
+   "buckle": "iron",
+   "tail": 1
+  },
+  "braies": true,
+  "boots": 0.25
+ },
+ "tools": {
+  "walk": [
+   "axe"
+  ]
+ },
+ "clips": [
+  "walk"
+ ],
+ "look": "a rough raider of about thirty-five from the cold northern hills, long ago. Hard weathered face with an old scar across the cheek, brows drawn together, narrowed eyes, firm jaw, reddish stubble (a full beard is added later), shaggy dark red-brown hair. Knee-length tunic of coarse muddy olive-brown wool, frayed at the hem and cuffs, patched, stained. Over the shoulders a short shaggy grey-brown wolf pelt. No belt: a real one is added later, leave plain cloth at the waist. Dark brown wool trousers wrapped with strips of cloth, heavy dark leather boots.",
+ "cell": 310,
+ "walk": {
+  "rushed_fw": 1
+ },
+ "hair_color": [
+  0.18,
+  0.08,
+  0.04
+ ],
+ "elbow": 0.7
+}

@@ -1,0 +1,146 @@
+{
+ "about": "Old farmer with a straw hat and white beard. Walks with a stick, and carries a basket of turnips.",
+ "body": {
+  "gender": 1.0,
+  "age": 0.92,
+  "muscle": 0.45,
+  "weight": 0.5,
+  "height": 0.44,
+  "proportions": 0.45,
+  "skin": "middleage_caucasian_male/middleage_caucasian_male.mhmat",
+  "hair": "short03/short03.mhclo",
+  "face": {
+   "head/head-fat-decr": 0.8,
+   "cheek/cheek-volume-decr": 0.9,
+   "cheek/cheek-bones-incr": 0.7,
+   "nose/nose-scale-vert-incr": 0.7,
+   "nose/nose-point-down": 0.6,
+   "nose/nose-volume-incr": 0.4,
+   "ears/ear-scale-incr": 0.7,
+   "chin/chin-prominent-incr": 0.5
+  }
+ },
+ "hair_color": [
+  0.75,
+  0.72,
+  0.68
+ ],
+ "wear": {
+  "tunic": {
+   "hem": 0.4,
+   "sleeve": 0.38,
+   "flare": 0.06,
+   "loose": 0.022,
+   "cloth": "linen",
+   "color": [
+    0.3,
+    0.19,
+    0.105
+   ],
+   "val": 1.0,
+   "sat": 0.5,
+   "shrink": -0.02,
+   "stiff": 0.8
+  },
+  "hat": {
+   "brim": 0.115,
+   "back": 18
+  },
+  "beard": {
+   "length": 0.075,
+   "color": [
+    0.55,
+    0.52,
+    0.47
+   ]
+  },
+  "pouch": {},
+  "belt": {
+   "kind": "cord",
+   "buckle": "none",
+   "color": [
+    0.42,
+    0.33,
+    0.2
+   ]
+  },
+  "boots": 0.105
+ },
+ "clips": [
+  "walk",
+  "basket"
+ ],
+ "basket_color": [
+  0.5,
+  0.42,
+  0.3
+ ],
+ "look": "a thin old farmer of about seventy in a small Mediterranean river town long ago. Sunburnt wrinkled face, white hair and white stubble. Thinning white hair on top. No hat: a straw hat is added later. Knee-length tunic of coarse walnut-brown wool, elbows patched, sweat marks, dusty hem. No belt: a real one is added later, leave plain cloth at the waist. Bare lower legs, old cracked leather ankle boots.",
+ "walk": {
+  "old_fw": 0.45,
+  "s4_slow_walk": 0.55
+ },
+ "carry_walk": {
+  "old_fw": 0.35,
+  "s4_slow_walk": 0.65
+ },
+ "stoop": [
+  -7,
+  0,
+  40
+ ],
+ "tools": {
+  "walk": [
+   "stick"
+  ]
+ },
+ "hairline": 0.075,
+ "basket_way": "hand",
+ "dye": {
+  "Boots": {
+   "hue": [
+    0,
+    45
+   ],
+   "to": 30,
+   "sat": 0.7,
+   "val": 1.25
+  },
+  "Tunic": {
+   "hue": [
+    0,
+    50
+   ],
+   "to": 40,
+   "sat": 0.48,
+   "val": 1.22
+  }
+ },
+ "locks": {
+  "n": 200,
+  "lift": 1.2,
+  "wild": 0.7,
+  "length": 1.5
+ },
+ "basket_twist": 0.5,
+ "basket_late": 2.8,
+ "carry_pace": 1.28,
+ "sway": 0.01,
+ "basket_up": -0.28,
+ "basket_fore": 0,
+ "gaze": [
+  6,
+  8
+ ],
+ "gaze_basket": [
+  8,
+  14
+ ],
+ "basket_size": 0.95,
+ "hand_out": 4,
+ "hand_fore": 3,
+ "hand_tilt": -9,
+ "hand_calm": 0.8,
+ "hand_head": 34,
+ "rock": 2
+}

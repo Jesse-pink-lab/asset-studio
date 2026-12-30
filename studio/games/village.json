@@ -1,0 +1,25 @@
+{
+ "about": "30 December 2026: orthographic, no stretch, the camera stands in the south-east and looks 35 degrees down; 1 unit = 2.75 m",
+ "px": 220,
+ "scale": 0.3636,
+ "elevation": 35,
+ "turn": -45,
+ "cell": 200,
+ "foot": 35,
+ "cols": 20,
+ "samples": 48,
+ "draw": {
+  "walk": 16,
+  "carry": 16,
+  "basket": 16,
+  "idle": 12,
+  "hammer": 26,
+  "strike": 30,
+  "shoot": 30
+ },
+ "shadow": [
+  1.326,
+  0.354
+ ],
+ "shadow_about": "how far a shadow falls for one unit of height, to the right and into the picture; the sun shines along the world's (0.55, 0.95, -0.80)"
+}

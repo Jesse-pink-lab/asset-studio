@@ -1,0 +1,90 @@
+{
+ "about": "Hooded raider with a bow. Walks and shoots.",
+ "body": {
+  "gender": 1.0,
+  "age": 0.5,
+  "muscle": 0.62,
+  "weight": 0.4,
+  "height": 0.55,
+  "proportions": 0.6,
+  "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+  "hair": "short02/short02.mhclo",
+  "face": {
+   "head/head-scale-vert-incr": 0.4,
+   "nose/nose-hump-incr": 0.9,
+   "nose/nose-scale-depth-incr": 0.4,
+   "cheek/cheek-volume-decr": 0.6,
+   "cheek/cheek-bones-incr": 0.6,
+   "chin/chin-height-incr": 0.5,
+   "forehead/forehead-trans-forward": 0.4
+  }
+ },
+ "wear": {
+  "tunic": {
+   "hem": 0.52,
+   "sleeve": 0.25,
+   "flare": 0.07,
+   "loose": 0.018,
+   "cloth": "wool",
+   "color": [
+    0.1,
+    0.115,
+    0.15
+   ],
+   "sat": 0.5,
+   "cuff": -0.012
+  },
+  "hood": {
+   "cloth": "wool",
+   "color": [
+    0.2,
+    0.12,
+    0.07
+   ],
+   "length": 0.12,
+   "face": 48
+  },
+  "quiver": {},
+  "belt": {
+   "kind": "leather",
+   "buckle": "iron",
+   "tail": 1
+  },
+  "boots": 0.22
+ },
+ "tools": {
+  "walk": [
+   "bow"
+  ],
+  "shoot": [
+   "bow"
+  ]
+ },
+ "clips": [
+  "walk",
+  "shoot"
+ ],
+ "look": "a lean raider archer of about thirty from the northern hills, long ago. Hard weathered face, brows drawn together in concentration, narrowed eyes, firm jaw, short dark stubble. Dark brown wool hood with a shoulder cape, rough blanket-stitched edges, rain-stained. Knee-length tunic of dark slate-grey wool, nearly charcoal, with worn patches, a narrow leather-laced neck and a thin rust-red cord sewn along hem and cuffs. No belt: a real one is added later, leave plain cloth at the waist. Bare lower legs with mud, wrapped dark leather ankle boots.",
+ "cell": 280,
+ "walk": {
+  "crouched_fw": 0.4,
+  "s1_normal_walk": 0.6
+ },
+ "dye": {
+  "Boots": {
+   "hue": [
+    0,
+    45
+   ],
+   "to": 24,
+   "sat": 0.6,
+   "val": 0.72
+  }
+ },
+ "gaze": [
+  20,
+  17
+ ],
+ "rock": 2.5,
+ "swing": 1.3
+}
