@@ -19,8 +19,8 @@ A gamepad (sticks, right trigger to run, A greet, X radio, Y close-up) and touch
 ## Files
 
 - `play/dist/index.html`: the finished page, written by `tools/build.mjs`; `rescuer.html` on the release page.
-- `rescuer.glb` on the release page: the model alone for other programs: bones, skin weights, 16 face movements, ordinary materials. No movements in it.
-- `play/tools/moves.mjs` puts all his movements into it (28: standing, walking, running, greeting and radio as the page plays them, and the 23 recordings), `blend.py` makes a Blender scene of that: every garment an object, every movement an action.
+- `play/dist/rescuer.glb`, written by `export.py --master`: the model alone for other programs: bones, skin weights, 16 face movements, ordinary materials. No movements in it.
+- `play/tools/moves.mjs` puts all his movements into it (28: standing, walking, running, greeting and radio as the page plays them, and the 23 recordings), `blend.py` makes a Blender scene of that: every garment an object, every movement an action. Both are ready in [`rescuer`](../rescuer).
 - `get_gnm.py`, `requirements.txt`: what `man.py` and `export.py` need on another computer. Tried with a new Python: the same model comes out, byte for byte.
 - `play/assets/`: what the page is built from. `play/src/`: its code.
 - `refs/` comes from `workshop.zip` on the release page. `refs/sharp_*.png`: the owner's three views and three faces, redrawn sharp by ChatGPT 6.3 Astra. The other pictures in `refs/` are Astra's too: other sides, equipment, clothes one by one, and the painted skin, trousers and boots (`rp_*`).

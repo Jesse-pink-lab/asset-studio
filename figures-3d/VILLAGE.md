@@ -89,7 +89,7 @@ third_party/venv/Scripts/python.exe dev/hero.py captures/farmer3/before_after.mp
 
 ## Limits
 
-- **Graphics card:** built for a strong desktop card. On a GeForce RTX 5070 Ti it draws about 71 pictures a second at 1920 x 1080 (65 to 79 during the first 40 seconds of the tour, with other programs running beside it; the slowest single picture took 72 ms). Shadows are drawn for every picture while somebody is near, and for every other picture when nobody is; for all pictures it would be 66, never 78. Weaker cards were not tested. It needs about 6 GB of free memory and 4 GB on the card; the first picture comes after about 15 seconds.
+- **Graphics card:** built for a strong desktop card. On a GeForce RTX 5070 Ti it draws about 71 pictures a second at 1920 x 1080 (65 to 79 during the first 40 seconds of the tour, with other programs running beside it; the slowest single picture took 72 ms). Shadows are drawn for every picture while somebody is near, and for every other picture when nobody is; for all pictures it would be 66, never 78. Weaker cards were not tested. It needs about 8 GB of free memory (measured while it starts) and 4 GB on the card; the first picture comes after about 15 seconds.
 - **The village is full.** Clay holds at most 2,147 MB of unpacked models and pictures; the village uses 2,125. The new farmer needs about 200 MB as he is, so before he can move in he needs smaller pictures and a thinner net, or others have to give something up.
 - **Clothes** are simulated beforehand for each movement. They do not react to you or to wind while playing. Hair does not move.
 - **Between two walks people still move badly.** Setting off, stopping, sharp corners and turning on the spot are blends, not recordings: feet slide 28 to 38 cm, and somebody turns round on one step. Measured in the running village: `art/motion/LIVE.md`. A walking controller is to cure it (`art/motion/CONTROLLER_A.md`).
@@ -119,7 +119,7 @@ Last run on 28 December 2026, all on this PC.
 | People getting about in the running village (`dev/live.py`) | Steady walking good, everything between two walks not: see Limits |
 | Smith: 27 blows on the glowing iron | All within 2 mm, up to 6.4 m/s |
 | Woodcutter: edge on the log | Within 0.1 mm, 8.4 m/s |
-| Finished Windows game | Started, ran, closed normally |
+| Finished Windows game | Built again on 30 December from the newest source. Unpacked from its zip it started, ran 300 pictures and closed normally; most memory 8.0 GB. With less free memory it stops while loading |
 
 ## Rebuild
 
