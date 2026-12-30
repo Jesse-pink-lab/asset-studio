@@ -1,0 +1,11 @@
+{
+  "kind": "object",
+  "title": "Storage jar",
+  "what": "a tall big-bellied medieval storage jar of coarse orange-buff earthenware, about 44 centimetres tall, with applied thumbed clay strips running down the body, a thick rolled rim and a flat base, patchy firing colours from orange to grey",
+  "height": 0.44,
+  "matter": "clay",
+  "weight": 5.0,
+  "triangles": 4500,
+  "hollow": true,
+  "look_in": false
+}

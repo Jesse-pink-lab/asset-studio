@@ -1,0 +1,10 @@
+// node tools/armcheck.mjs      how evenly the arms swing in every recording: height and reach of both hands against the hips, in centimetres. And how the arms hang when he stands.
+import fs from 'node:fs'; import path from 'node:path'; import { Library } from '../src/walk/library.js'; import { Body } from '../src/walk/walker.js'; import { ID, JOINTS } from '../src/walk/skeleton.js';
+const A = path.resolve(import.meta.dirname, '../assets'), meta = JSON.parse(fs.readFileSync(path.join(A, 'moves.json'))), raw = fs.readFileSync(path.join(A, 'moves.bin')), body = new Body(meta.off, meta.sole), lib = new Library(meta, raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.byteLength), body);
+const F = { G: [], P: [] }, avg = a => a.reduce((x, y) => x + y, 0) / a.length, dev = a => { const m = avg(a); return Math.sqrt(avg(a.map(x => (x - m) ** 2))) }, f = x => (x * 100).toFixed(1).padStart(6);
+console.log('clips', lib.clips.length, 'pictures', lib.n); const seen = new Set();
+for (const c of lib.clips) {
+  const S = { L: { y: [], z: [], x: [] }, R: { y: [], z: [], x: [] } }, head = [], sp = []; const n = c.n ?? c.len ?? c.end - c.start; for (let i = c.start; i < c.start + n; i += 4) { const p = lib.pose(i); body.fk(p, F); const h = F.P[ID.hips]; for (const s of ['L', 'R']) { const q = F.P[ID['hand' + s]]; S[s].y.push(q[1] - h[1]); S[s].z.push(q[2] - h[2]); S[s].x.push(Math.abs(q[0] - h[0])) } const g = F.G[ID.head], fy = 2 * (g[1] * g[2] - g[3] * g[0]); head.push(Math.asin(Math.max(-1, Math.min(1, fy))) * 57.3); const d = lib.delta(i, 1); sp.push(Math.hypot(d[0], d[1]) * 60) }
+  console.log(`${String(c.name || c.set).slice(0, 34).padEnd(34)} ${c.set.padEnd(5)} ${(n / 60).toFixed(0).padStart(4)} s  ${avg(sp).toFixed(1)} m/s | height L${f(avg(S.L.y))} R${f(avg(S.R.y))} | swing L${f(dev(S.L.z))} R${f(dev(S.R.z))} | out L${f(avg(S.L.x))} R${f(avg(S.R.x))} | chin up ${avg(head).toFixed(0)} deg, +-${dev(head).toFixed(0)}`);
+}
+const idle = lib.clips.find(c => c.set === 'idle'); body.fk(lib.pose(idle.start + 60), F); for (const j of ['armL', 'foreL', 'handL', 'armR', 'foreR', 'handR']) console.log('standing', j, F.P[ID[j]].map(x => +x.toFixed(3)));

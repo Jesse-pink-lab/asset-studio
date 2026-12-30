@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Cabbage",
+  "what": "one single growing cabbage plant of an old open-hearted variety, about 40 centimetres across: a firm pale green heart in the middle and eight big loose blue-green outer leaves spread flat around it, thick white veins, some leaves nibbled by caterpillars, a few drops of soil; cut off flat below at ground level",
+  "width": 0.42,
+  "matter": "plant",
+  "weight": 1.8,
+  "triangles": 3600,
+  "texture": 1024,
+  "call_it": "vegetable",
+  "warts": false,
+  "stands": false
+}

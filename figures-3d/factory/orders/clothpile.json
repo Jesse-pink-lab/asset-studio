@@ -1,0 +1,10 @@
+{
+  "kind": "object",
+  "title": "Folded cloth",
+  "what": "a neat stack of five folded pieces of hand-woven woollen cloth, each a different plant-dyed colour: madder red, woad blue, weld yellow, green, undyed cream; soft thick folds at the front, slightly uneven",
+  "width": 0.42,
+  "matter": "wool",
+  "weight": 5.5,
+  "triangles": 2600,
+  "texture": 1024
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Gittern",
+  "model": "assets/models/hand.glb#lute",
+  "seen_from": [
+    20,
+    10
+  ],
+  "what": "a small medieval gittern (lute family): bowl and neck carved from one piece of brown pear wood, pale spruce soundboard with a finely carved round rose, dark fingerboard, gut strings and tied gut frets, a small bridge, sickle-shaped peg box with pegs; honey-coloured varnish, worn where the arm rests",
+  "matter": "oak",
+  "weight": 0.7,
+  "texture": 2048
+}

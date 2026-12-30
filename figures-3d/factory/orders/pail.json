@@ -1,0 +1,10 @@
+{
+  "kind": "object",
+  "title": "Pail",
+  "what": "a coopered wooden pail about 30 centimetres tall with straight staves, two ash hoops, one stave on each side left longer and pierced for a rope handle; the thick hemp rope handle stands up in a loop above the pail; wet dark wood inside",
+  "height": 0.44,
+  "matter": "oak",
+  "weight": 2.4,
+  "triangles": 4500,
+  "hollow": true
+}

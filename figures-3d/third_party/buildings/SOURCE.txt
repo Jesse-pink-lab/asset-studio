@@ -1,0 +1,18 @@
+Sources of the building surfaces. Downloaded 27 December 2026 without an account.
+
+POLY HAVEN SCANS (https://polyhaven.com, licence CC0: https://polyhaven.com/license)
+Folder polyhaven/ID holds colour, normal and height at 2K. Page of each: https://polyhaven.com/a/ID
+art/buildings.py turns them into the textures named on the left (assets/textures).
+
+  rubble, rubble_c   castle_wall_slates         also the source of the stone outlines in models/lib/scan.ts
+  thatch, thatch_c   reed_roof_04
+  daub, daub_c       yellow_plaster_02, clay_plaster
+  lime               worn_plaster_wall, white_plaster_rough_01, clay_plaster, yellow_plaster_02
+  oak, oak_c         rough_wood, old_planks_02, weathered_planks, wood_planks_grey, dark_wooden_planks, beam_wall_01, medieval_wood
+
+The texture assets/textures/thatch.png replaced an earlier one; the earlier one is kept in third_party/own_textures/thatch.png.
+
+SHAPES: MUSEUM VILLAGE DUEPPEL (https://zenodo.org/records/10220457 and its twelve sister records)
+Licence CC BY 4.0. Credit: HTW Berlin - DE:HIVE/City Museum Berlin.
+Only the preview pictures were looked at, for proportions, roof shapes, ridge poles and wall types. No scan, texture or picture from
+these records is in the game.

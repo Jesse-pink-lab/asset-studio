@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Pear",
+  "what": "one single small hard cooking pear lying on its side, 8 centimetres long, yellow-green with brown specks and a russet neck, a curved woody stalk",
+  "longest": 0.085,
+  "matter": "fruit",
+  "weight": 0.085,
+  "triangles": 800,
+  "texture": 256,
+  "warts": false,
+  "smooth": 14,
+  "stands": false
+}

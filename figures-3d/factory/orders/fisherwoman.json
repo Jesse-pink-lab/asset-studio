@@ -1,0 +1,91 @@
+{
+  "kind": "person",
+  "title": "Old Fisherwoman",
+  "face": "a thin woman of about sixty-five with a long angular face, hollow cheeks, prominent cheekbones, a crooked narrow nose and pale blue eyes. Deeply weathered reddish skin with fine wrinkles around the mouth. Sparse iron-grey hair combed back, ears visible.",
+  "what": "a thin fisherwoman of about sixty-five around the year 1340. She wears a coarse brown wool gown with long narrow sleeves, hand-sewn seams and mismatched patches of darker wool over both elbows and one knee. The frayed hem is stiff with dried mud and salt. An unbleached linen smock shows at the neck. A faded blue linen headscarf with neatly hemmed edges is tied beneath her chin. Darned grey wool stockings and cracked brown leather shoes with hand-stitched seams. Her bony hands are chapped and red.",
+  "eyes": "blue",
+  "height": 1.56,
+  "cut": "GOWN",
+  "shape": {
+    "bust": -2.4,
+    "under": -1.8,
+    "waist": -2.1,
+    "belly": -1.6,
+    "hip": -1.7,
+    "arm": -1.5,
+    "neck": -0.9,
+    "shoulder": -0.8,
+    "thigh": -1.6,
+    "delt": -1.1
+  },
+  "main": {
+    "hem": 0.12,
+    "cuff": 0.53,
+    "color": [
+      0.135,
+      0.081,
+      0.044
+    ]
+  },
+  "steps": [
+    [
+      "collar",
+      {
+        "color": [
+          0.48,
+          0.43,
+          0.34
+        ],
+        "neck": [
+          0.092,
+          0.058,
+          0.09
+        ]
+      }
+    ],
+    [
+      "coif",
+      {
+        "color": [
+          0.105,
+          0.174,
+          0.245
+        ]
+      }
+    ],
+    [
+      "legs",
+      {
+        "color": [
+          0.17,
+          0.155,
+          0.13
+        ],
+        "top": 0.32
+      }
+    ],
+    [
+      "shoes",
+      {
+        "color": [
+          0.085,
+          0.043,
+          0.022
+        ],
+        "height": 0.1
+      }
+    ],
+    [
+      "bare",
+      {
+        "sleeve": 0.5,
+        "neck_low": 1.22
+      }
+    ]
+  ],
+  "does": [
+    "walk",
+    "rest",
+    "chat"
+  ]
+}

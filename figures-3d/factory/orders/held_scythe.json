@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Scythe",
+  "model": "assets/models/hand.glb#scythe",
+  "seen_from": [
+    30,
+    10
+  ],
+  "what": "a medieval scythe: long slightly curved round ash snath with two short hand grips, at the lower end a long narrow curved forged iron blade, dark on the back and bright along the whetted edge, fixed with an iron ring and a wedge",
+  "matter": "ash",
+  "weight": 2.6,
+  "texture": 1024
+}

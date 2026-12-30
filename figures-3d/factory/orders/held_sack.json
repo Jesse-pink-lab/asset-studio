@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Sack of flour",
+  "model": "assets/models/hand.glb#sack",
+  "seen_from": [
+    40,
+    25
+  ],
+  "what": "a long heavy sack of flour made of coarse undyed hemp cloth with a visible open weave, bent over in the middle as it lies on a shoulder, deep creases at the bend, dusted white, tied at one end with hemp cord",
+  "matter": "linen",
+  "weight": 30,
+  "texture": 1024
+}

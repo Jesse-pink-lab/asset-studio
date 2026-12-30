@@ -1,0 +1,5 @@
+Repaint the attached 3D render as a real high-resolution photograph of real human skin. It shows the same left hand and forearm four times in a row: back of the hand, palm, and the two edge-on sides. Keep all four exactly where they are: identical outlines, identical size, identical position in the frame, identical finger positions and gaps. Do not move, resize, crop, turn or re-pose anything. Same landscape format, same plain mid-grey background. All four views show the same hand, so skin tone, veins, freckles and marks must agree between them.
+
+Skin: the hand of a European countrywoman about thirty years old who bakes, washes and gardens. Fair skin with a rosy tint at knuckles and fingertips, soft visible veins, short clean natural nails, slightly dry skin on the knuckles, a few faint freckles on the forearm, a pink palm with clear lines.
+
+Light: completely flat, soft, even studio light from the camera direction, no cast shadows, no bright highlights, only soft natural shading in the creases. Sharp focus everywhere, fine skin detail. No jewellery, no sleeves, no text.

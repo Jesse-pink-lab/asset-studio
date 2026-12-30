@@ -1,0 +1,12 @@
+{
+  "kind": "object",
+  "title": "Garden hoe",
+  "like": "assets/models/hand.glb#hoe",
+  "what": "a medieval garden hoe, 1 metre 50 long, standing upright with its iron at the bottom: long straight round ash handle, at the lower end a socketed forged iron blade 18 centimetres wide, standing at a right angle to the handle like a foot, earth dried on it",
+  "picture_note": "Handle up, blade down and pointing forward.",
+  "matter": "ash",
+  "weight": 1.6,
+  "triangles": 4000,
+  "texture": 1024,
+  "stands": false
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "object",
+  "title": "Firewood",
+  "like": "assets/models/hand.glb#log",
+  "what": "a short thin round of ash firewood standing upright on its sawn end, 31 centimetres tall and 9.5 thick, rough grey-brown bark all round, pale sawn top with year rings and a drying crack",
+  "matter": "oak",
+  "weight": 1.5,
+  "triangles": 1800,
+  "texture": 1024,
+  "stands": false
+}

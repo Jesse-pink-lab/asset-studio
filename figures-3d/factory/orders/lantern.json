@@ -1,0 +1,9 @@
+{
+  "kind": "object",
+  "title": "Lantern",
+  "what": "a medieval lantern of hammered iron plate with four thin panes of scraped cow horn, conical top with rows of punched holes, ring handle on top, small door with a latch, about 32 centimetres tall with its ring, a stump of tallow candle visible as a pale shape behind the horn",
+  "height": 0.32,
+  "matter": "iron",
+  "weight": 1.3,
+  "triangles": 5000
+}

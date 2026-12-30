@@ -1,0 +1,11 @@
+*.webp binary
+*.glb binary
+*.bin binary
+*.flac binary
+*.mp3 binary
+*.wav binary
+*.npy binary
+*.npz binary
+*.jpg binary
+*.png binary
+*.blend binary

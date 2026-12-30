@@ -1,0 +1,19 @@
+{
+  "kind": "animal",
+  "what": "a sturdy small medieval European bay cob cart horse: rich reddish-brown bay short coat, black mane lying neat and close against the neck, black lower legs with light feathering above broad dark hooves, small white star and narrow blaze on the forehead, alert upright ears, long black tail hanging clear of the hind legs",
+  "legs": 4,
+  "height": 1.88,
+  "matter": "fur",
+  "triangles": 12000,
+  "texture": 2048,
+  "grade": {
+    "hue": [
+      5,
+      85
+    ],
+    "chroma": 0.74,
+    "light": 0.8,
+    "turn": 10,
+    "specks": 1
+  }
+}

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Everything from the sculpts to the finished files, one job after the other (about 25 minutes, up to 5 GB of memory). sh crew/full.sh, then `sh dev/clay.sh bake crew/pier.ts`, `python crew/thin.py`, and in crew/play: node tools/build.mjs
+cd "$(dirname "$0")/.." || exit 1; export PYTHONIOENCODING=utf-8; P=third_party/venv/Scripts/python.exe
+for s in "man.py" "fit.py vest" "fit.py hoodie hood pack trousers boot" "straps.py" "hard.py" "weave.py" "bake.py seen" "bake.py flat hoodie" "bake.py flat vest" "bake.py flat legs" "bake.py flat boot" "iron.py" "bake.py paint hoodie --full" "bake.py paint vest --full" "bake.py paint legs" "bake.py paint boot --full" "soles.py" "wear.py lay" "skin.py second 2048" "skin.py brows" "skin.py tint" "skin.py creases" "motion/wave.py" "sound/make.py" "scenery.py" "scans.py" "export.py --master" "export.py --pictures --only-pictures"; do echo "== $s"; $P crew/$s 2>&1 | tail -1 | cut -c1-180; done; echo ALL DONE

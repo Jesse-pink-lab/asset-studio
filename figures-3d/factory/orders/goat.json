@@ -1,0 +1,10 @@
+{
+  "kind": "animal",
+  "picture": "art/refs/obj_goat.png",
+  "what": "a grown nanny goat of an old European landrace: rough brown and white coat, white blaze on the face, dark stripe along the back, short tail, a pair of slender horns curving backwards, a small beard, ears held out sideways, neat cloven hooves, small udder",
+  "legs": 4,
+  "height": 0.93,
+  "matter": "fur",
+  "triangles": 11000,
+  "texture": 2048
+}

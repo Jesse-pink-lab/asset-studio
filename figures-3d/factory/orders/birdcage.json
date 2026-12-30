@@ -1,0 +1,25 @@
+{
+  "kind": "object",
+  "title": "Hanging Songbird Cage",
+  "what": "A square wooden songbird cage 38 centimetres tall and 24 centimetres across, with four oak corner posts mortised into solid oak floor and roof boards. Nine round ash bars a centimetre thick on each side, three sliding upwards together for a door. One horizontal perch and a carved oak hanging loop pegged into the roof. Pale honey-brown wood weathered grey along the edges, dried droppings on the floor. No bird inside.",
+  "longest": 0.38,
+  "matter": "oak",
+  "weight": 1.8,
+  "stands": false,
+  "hollow": true,
+  "parts": [
+    {"board": [0.24, 0.02, 0.24], "at": [0, 0.01, 0], "round": 0.004},
+    {"board": [0.24, 0.018, 0.24], "at": [0, 0.329, 0], "round": 0.004},
+    {"board": [0.02, 0.306, 0.02], "at": [0.105, 0.17, 0.105], "mirror": "xz", "round": 0.003},
+    {"rod": [[-0.0788, 0.012, 0.106], [-0.0788, 0.326, 0.106]], "d": 0.008, "times": 9, "step": [0.0197, 0, 0], "of": "ash", "rough": 0.5},
+    {"rod": [[-0.0788, 0.012, -0.106], [-0.0788, 0.326, -0.106]], "d": 0.008, "times": 9, "step": [0.0197, 0, 0], "of": "ash", "rough": 0.5},
+    {"rod": [[0.106, 0.012, -0.0788], [0.106, 0.326, -0.0788]], "d": 0.008, "times": 9, "step": [0, 0, 0.0197], "mirror": "x", "of": "ash", "rough": 0.5},
+    {"board": [0.054, 0.012, 0.007], "at": [0, 0.062, 0.1125], "round": 0.002},
+    {"board": [0.054, 0.012, 0.007], "at": [0, 0.302, 0.1125], "round": 0.002},
+    {"rod": [[0, 0.3, 0.118], [0, 0.302, 0.128]], "d": [0.009, 0.013], "rough": 0},
+    {"rod": [[0.1125, 0.118, -0.108], [0.1125, 0.118, 0.108]], "d": 0.008, "mirror": "x", "of": "ash", "rough": 0.2},
+    {"rod": [[-0.128, 0.1285, 0.0099], [0.128, 0.1285, 0.0099]], "d": 0.0115, "of": "ash", "rough": 0.2},
+    {"turned": [[0.016, 0], [0.018, 0.006], [0.01, 0.012]], "at": [0, 0.336, 0]},
+    {"hoop": 0.0165, "at": [0, 0.3605, 0], "axis": [0, 0, 1], "d": 0.0085, "rough": 0.4}
+  ]
+}

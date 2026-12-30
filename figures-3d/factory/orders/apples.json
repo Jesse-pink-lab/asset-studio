@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "title": "Basket of apples",
+  "what": "a low round wicker basket of peeled and unpeeled willow, about 50 centimetres across and 30 high, heaped full with small old-variety apples, red-cheeked and yellow-green, some russeted, a few leaves among them",
+  "width": 0.52,
+  "matter": "wicker",
+  "weight": 15,
+  "texture": 2048,
+  "shape": "drum",
+  "parts": [
+    {"basket": [0.37, 0.48], "high": 0.225, "withy": 0.0085, "stakes": 26, "full": true},
+    {"heap": "apple", "each": 260, "at": [0, 0.185, 0], "across": 0.468, "size": [0.054, 0.068], "high": 0.09, "leaves": 6, "of": "fruit"}
+  ]
+}

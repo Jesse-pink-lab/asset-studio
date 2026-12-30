@@ -1,0 +1,440 @@
+{
+ "front": {
+  "prompt": [
+   "who",
+   "legs",
+   "pose_front"
+  ],
+  "refs": [
+   "look/b_front.png",
+   "look/a_close.png",
+   "look/c_side.png"
+  ]
+ },
+ "head": {
+  "prompt": [
+   "who",
+   "head_sheet"
+  ],
+  "refs": [
+   "look/a_close.png",
+   "look/b_front.png",
+   "look/c_side.png"
+  ]
+ },
+ "back": {
+  "prompt": [
+   "same",
+   "who",
+   "legs",
+   "pose_back"
+  ],
+  "refs": [
+   "refs/front.png",
+   "look/c_side.png",
+   "look/b_front.png"
+  ]
+ },
+ "side": {
+  "prompt": [
+   "same",
+   "who",
+   "legs",
+   "pose_side"
+  ],
+  "refs": [
+   "refs/front.png",
+   "look/c_side.png",
+   "look/b_front.png"
+  ]
+ },
+ "head_back": {
+  "prompt": [
+   "head_back"
+  ],
+  "refs": [
+   "refs/head.png",
+   "look/c_side.png"
+  ]
+ },
+ "gear": {
+  "prompt": [
+   "gear"
+  ],
+  "refs": [
+   "refs/front.png",
+   "look/a_close.png",
+   "look/b_front.png"
+  ]
+ },
+ "smile": {
+  "prompt": [
+   "smile",
+   "who"
+  ],
+  "refs": [
+   "look/a_close.png",
+   "refs/head.png",
+   "refs/front.png"
+  ]
+ },
+ "vest": {
+  "prompt": [
+   "vest"
+  ],
+  "refs": [
+   "refs/front.png",
+   "look/c_side.png",
+   "look/a_close.png"
+  ]
+ },
+ "hoodie": {
+  "prompt": [
+   "hoodie"
+  ],
+  "refs": [
+   "refs/front.png",
+   "refs/side.png"
+  ]
+ },
+ "hood_back": {
+  "prompt": [
+   "hood_back"
+  ],
+  "refs": [
+   "refs/back.png",
+   "refs/side.png"
+  ]
+ },
+ "boot": {
+  "prompt": [
+   "boot"
+  ],
+  "refs": [
+   "refs/front.png",
+   "refs/side.png"
+  ]
+ },
+ "trousers": {
+  "prompt": [
+   "trousers"
+  ],
+  "refs": [
+   "refs/front.png",
+   "refs/side.png",
+   "refs/back.png"
+  ]
+ },
+ "vest_bare": {
+  "prompt": [
+   "vest_bare"
+  ],
+  "refs": [
+   "refs/vest.png",
+   "refs/front.png",
+   "look/c_side.png"
+  ]
+ },
+ "pack": {
+  "prompt": [
+   "pack"
+  ],
+  "refs": [
+   "refs/back.png",
+   "refs/vest.png",
+   "look/c_side.png"
+  ]
+ },
+ "hood": {
+  "prompt": [
+   "hood"
+  ],
+  "refs": [
+   "refs/side.png",
+   "refs/hoodie.png",
+   "look/c_side.png",
+   "refs/back.png"
+  ]
+ },
+ "hoodie2": {
+  "prompt": [
+   "hoodie2"
+  ],
+  "refs": [
+   "refs/hoodie.png",
+   "refs/hood.png",
+   "refs/side.png"
+  ]
+ },
+ "rp_head_front": {
+  "prompt": [
+   "rp_head2"
+  ],
+  "refs": [
+   "build/rp_head_front.png",
+   "refs/sharp_face_front.png",
+   "refs/sharp_face_portrait.png",
+   "refs/sharp_face_side.png"
+  ]
+ },
+ "rp_head_right45": {
+  "prompt": [
+   "rp_head2"
+  ],
+  "refs": [
+   "build/rp_head_right45.png",
+   "refs/sharp_face_portrait.png",
+   "refs/sharp_face_front.png",
+   "refs/sharp_face_side.png"
+  ]
+ },
+ "rp_head_right": {
+  "prompt": [
+   "rp_head2"
+  ],
+  "refs": [
+   "build/rp_head_right.png",
+   "refs/sharp_face_side.png",
+   "refs/sharp_face_portrait.png",
+   "refs/sharp_face_front.png"
+  ]
+ },
+ "rp_head_back": {
+  "prompt": [
+   "rp_head2"
+  ],
+  "refs": [
+   "build/rp_head_back.png",
+   "refs/sharp_face_side.png",
+   "refs/head_back.png",
+   "refs/sharp_face_portrait.png"
+  ]
+ },
+ "rp_head_top": {
+  "prompt": [
+   "rp_head"
+  ],
+  "refs": [
+   "build/rp_head_top.png",
+   "refs/head.png",
+   "refs/head_back.png"
+  ]
+ },
+ "rp_arms": {
+  "prompt": [
+   "rp_arms"
+  ],
+  "refs": [
+   "build/rp_arms.png",
+   "refs/front.png"
+  ]
+ },
+ "rp_legs_front": {
+  "prompt": [
+   "rp_legs"
+  ],
+  "refs": [
+   "build/rp_legs_front.png",
+   "refs/front.png",
+   "refs/side.png"
+  ]
+ },
+ "rp_legs_back": {
+  "prompt": [
+   "rp_legs"
+  ],
+  "refs": [
+   "build/rp_legs_back.png",
+   "refs/back.png",
+   "refs/side.png"
+  ]
+ },
+ "rp_legs_side": {
+  "prompt": [
+   "rp_legs"
+  ],
+  "refs": [
+   "build/rp_legs_side.png",
+   "refs/front.png",
+   "refs/side.png"
+  ]
+ },
+ "rp_boot": {
+  "prompt": [
+   "rp_boot"
+  ],
+  "refs": [
+   "build/rp_boot.png",
+   "refs/boot.png",
+   "refs/front.png"
+  ]
+ },
+ "sharp_face_portrait": {
+  "prompt": [
+   "sharp",
+   "sharp_id"
+  ],
+  "refs": [
+   "look/crop_face_portrait.png",
+   "look/crop_face_front.png",
+   "look/crop_face_side.png"
+  ]
+ },
+ "sharp_face_front": {
+  "prompt": [
+   "sharp",
+   "sharp_id"
+  ],
+  "refs": [
+   "look/crop_face_front.png",
+   "look/crop_face_portrait.png",
+   "look/crop_face_side.png"
+  ]
+ },
+ "sharp_face_side": {
+  "prompt": [
+   "sharp",
+   "sharp_id"
+  ],
+  "refs": [
+   "look/crop_face_side.png",
+   "look/crop_face_portrait.png",
+   "look/crop_face_front.png"
+  ]
+ },
+ "sharp_portrait": {
+  "prompt": [
+   "sharp",
+   "sharp_gear",
+   "sharp_id"
+  ],
+  "refs": [
+   "look/a_close.png",
+   "look/b_front.png",
+   "look/c_side.png"
+  ]
+ },
+ "sharp_front": {
+  "prompt": [
+   "sharp",
+   "sharp_gear",
+   "sharp_id"
+  ],
+  "refs": [
+   "look/b_front.png",
+   "look/a_close.png",
+   "look/c_side.png"
+  ]
+ },
+ "sharp_side": {
+  "prompt": [
+   "sharp",
+   "sharp_gear",
+   "sharp_id"
+  ],
+  "refs": [
+   "look/c_side.png",
+   "look/a_close.png",
+   "look/b_front.png"
+  ]
+ },
+ "target_0": {
+  "prompt": [
+   "harbour_real"
+  ],
+  "refs": [
+   "look/now_0.png"
+  ]
+ },
+ "target_1": {
+  "prompt": [
+   "harbour_real"
+  ],
+  "refs": [
+   "look/now_1.png"
+  ]
+ },
+ "target_2": {
+  "prompt": [
+   "harbour_real"
+  ],
+  "refs": [
+   "look/now_2.png"
+  ]
+ },
+ "target_3": {
+  "prompt": [
+   "harbour_real"
+  ],
+  "refs": [
+   "look/now_3.png"
+  ]
+ },
+ "far_mole": {
+  "prompt": [
+   "cut",
+   "far_mole"
+  ],
+  "refs": [
+   "refs/target_0.png"
+  ]
+ },
+ "far_quay": {
+  "prompt": [
+   "cut",
+   "far_quay"
+  ],
+  "refs": [
+   "refs/target_2.png"
+  ]
+ },
+ "far_boats": {
+  "prompt": [
+   "cut",
+   "far_boats"
+  ],
+  "refs": []
+ },
+ "far_hills": {
+  "prompt": [
+   "cut",
+   "far_hills"
+  ],
+  "refs": []
+ },
+ "endgrain": {
+  "prompt": [
+   "endgrain"
+  ],
+  "refs": []
+ },
+ "openings": {
+  "prompt": [
+   "openings"
+  ],
+  "refs": [
+   "refs/target_3.png"
+  ]
+ },
+ "quaywall": {
+  "prompt": [
+   "quaywall"
+  ],
+  "refs": [
+   "refs/target_1.png"
+  ]
+ },
+ "far_hills2": {
+  "prompt": [
+   "cut",
+   "far_hills2"
+  ],
+  "refs": []
+ },
+ "store_inside": {
+  "prompt": [
+   "store_inside"
+  ],
+  "refs": []
+ }
+}

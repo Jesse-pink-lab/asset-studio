@@ -1,0 +1,10 @@
+{
+  "kind": "animal",
+  "title": "Grey Donkey",
+  "what": "A small six-year-old jenny of an old northern European landrace, with a sturdy compact body, narrow chest, slender legs and small upright hooves. Shaggy mouse-grey coat with a dark brown stripe down the spine crossed by a broad dark stripe over both shoulders. Pale cream muzzle, pale eye rings and a whitish belly. Long upright ears tipped with black, short erect charcoal mane and a thin grey tail ending in a coarse black tassel. No horns, halter or saddle.",
+  "legs": 4,
+  "height": 1.34,
+  "matter": "fur",
+  "triangles": 12000,
+  "texture": 2048
+}

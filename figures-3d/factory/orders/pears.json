@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "title": "Basket of pears",
+  "what": "a low round wicker basket of brown willow, about 50 centimetres across and 30 high, heaped full with small hard yellow-green pears with brown spots and stalks",
+  "width": 0.52,
+  "matter": "wicker",
+  "weight": 15,
+  "texture": 2048,
+  "shape": "drum",
+  "parts": [
+    {"basket": [0.36, 0.48], "high": 0.23, "withy": 0.009, "stakes": 24, "full": true},
+    {"heap": "pear", "each": 220, "at": [0, 0.19, 0], "across": 0.468, "size": [0.066, 0.084], "high": 0.085, "of": "fruit"}
+  ]
+}

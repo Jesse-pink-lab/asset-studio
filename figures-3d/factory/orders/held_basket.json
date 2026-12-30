@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Market basket",
+  "model": "assets/models/hand.glb#basket",
+  "seen_from": [
+    30,
+    25
+  ],
+  "what": "a round market basket of brown and peeled willow with a tall arched handle wrapped with split cane at the top, half full of small red and yellow-green apples and a few green cabbage leaves",
+  "matter": "wicker",
+  "weight": 3,
+  "texture": 2048
+}

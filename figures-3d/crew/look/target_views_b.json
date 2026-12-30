@@ -1,0 +1,1 @@
+{"w": 1536, "h": 1024, "cols": 1, "shots": [{"put": [11.2, 1.5, 1.6], "go": 2, "view": {"yaw": -1.0, "pitch": 0.25, "dist": 5.5, "close": false, "still": 0, "pinned": true}}, {"put": [0, -3.2, 0.35], "go": 2, "view": {"yaw": 3.0, "pitch": 0.1, "dist": 5.0}}]}

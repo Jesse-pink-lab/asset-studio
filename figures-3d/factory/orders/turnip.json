@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Turnip",
+  "what": "one single small round turnip lying on its side, 7 centimetres across, purple above and white below, thin tail root, green leaf stumps cut short, a little earth",
+  "longest": 0.1,
+  "matter": "fruit",
+  "weight": 0.16,
+  "triangles": 900,
+  "texture": 256,
+  "warts": false,
+  "smooth": 10,
+  "stands": false
+}

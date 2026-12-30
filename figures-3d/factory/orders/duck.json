@@ -1,0 +1,11 @@
+{
+  "kind": "animal",
+  "what": "a wild-type medieval farm mallard drake: glossy dark bottle-green head, narrow white neck ring, rich chestnut brown breast, finely vermiculated pale grey flanks, folded brown wings with a dark blue speculum bar, short upturned black-and-white tail, dull olive-yellow bill",
+  "picture_note": "The duck rests horizontally as if floating on calm water that is not shown: legs and feet are completely hidden tucked under the belly, keel flat at the bottom, wings folded tight to the body.",
+  "legs": 0,
+  "height": 0.29,
+  "matter": "feather",
+  "triangles": 7000,
+  "texture": 1024,
+  "stands": false
+}

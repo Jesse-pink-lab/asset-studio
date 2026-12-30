@@ -11,6 +11,7 @@ Makes animated people and animals for games seen from above. One settings file p
 ## Read this too
 - **[GUIDE.md](GUIDE.md)**: how to make rich, immersive assets in the style you are after, and screens, sounds and moments that make players feel something. With checklists.
 - **[SOURCES.md](SOURCES.md)**: everything we learned from, sorted by question. Go there when the studio doesn't get something right.
+- **[figures-3d](figures-3d/README.md)**: the 3D side. A man you can walk through a harbour in the browser (GLB, Blender scene, 28 movements, exporter, the page's source) and a medieval village at work.
 - Working with an AI assistant? It finds its instructions in [AGENTS.md](AGENTS.md).
 
 ## What you need

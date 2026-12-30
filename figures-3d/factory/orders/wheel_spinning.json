@@ -1,0 +1,29 @@
+{
+  "kind": "object",
+  "what": "a great wheel for spinning wool as used in the fourteenth century, all of pale ash wood: a big thin wheel with twelve turned spokes, its axle in an upright post, turning beside a sloping three-legged bench; at the far end a small wooden upright carries two little wooden bearings that hold a long thin horizontal iron spindle with a wooden pulley on it; a thin linen drive cord runs round the wheel and the pulley. The long thin spindle is dark grey forged iron, everything else is wood, clean and worn pale by hands",
+  "height": 1.41,
+  "matter": "ash",
+  "weight": 11,
+  "texture": 2048,
+  "parts": [
+    {"board": [1.18, 0.05, 0.17], "at": [0.1, 0.46, 0], "turn": [0, 0, 5], "round": 0.01},
+    {"rod": [[-0.4, 0.44, 0.05], [-0.5, 0.0, 0.2]], "d": [0.05, 0.036]},
+    {"rod": [[-0.4, 0.44, -0.05], [-0.5, 0.0, -0.2]], "d": [0.05, 0.036]},
+    {"rod": [[0.6, 0.52, 0], [0.7, 0.0, 0]], "d": [0.05, 0.036]},
+    {"board": [0.075, 0.5, 0.05], "at": [-0.28, 0.68, 0.045], "round": 0.008},
+    {"turned": [[0.03, 0], [0.034, 0.02], [0.018, 0.035], [0.001, 0.05]], "at": [-0.28, 0.925, 0.045]},
+    {"rod": [[-0.28, 0.85, 0.01], [-0.28, 0.85, 0.25]], "d": 0.018, "rough": 0},
+    {"turned": [[0.034, 0], [0.05, 0.015], [0.052, 0.055], [0.034, 0.075]], "at": [-0.28, 0.85, 0.147], "axis": [0, 0, 1]},
+    {"turned": [[0.013, 0], [0.015, 0.012], [0.004, 0.018]], "at": [-0.28, 0.85, 0.243], "axis": [0, 0, 1]},
+    {"rod": [[-0.28, 0.89, 0.185], [-0.28, 1.05, 0.185], [-0.28, 1.12, 0.185], [-0.28, 1.19, 0.185], [-0.28, 1.4060000000000001, 0.185]], "d": [0.016, 0.016, 0.026, 0.016, 0.013], "times": 12, "spin": [0, 0, 30], "about": [-0.28, 0.85, 0.185], "rough": 0.1},
+    {"hoop": 0.5640000000000001, "at": [-0.28, 0.85, 0.185], "axis": [0, 0, 1], "d": [0.055, 0.011], "rough": 0.4},
+    {"board": [0.045, 0.42, 0.045], "at": [0.6, 0.71, 0.045], "round": 0.007},
+    {"turned": [[0.018, 0], [0.024, 0.012], [0.004, 0.03]], "at": [0.6, 0.915, 0.045]},
+    {"board": [0.026, 0.024, 0.23], "at": [0.6, 0.785, 0.145], "round": 0.004},
+    {"board": [0.024, 0.09, 0.014], "at": [0.6, 0.824, 0.135], "round": 0.003},
+    {"board": [0.024, 0.09, 0.014], "at": [0.6, 0.824, 0.235], "round": 0.003},
+    {"rod": [[0.6, 0.842, 0.11], [0.6, 0.842, 0.27], [0.6, 0.842, 0.44]], "d": [0.0075, 0.0075, 0.003], "of": "iron", "rough": 0},
+    {"turned": [[0.01, 0], [0.019, 0.006], [0.012, 0.012], [0.019, 0.018], [0.01, 0.024]], "at": [0.6, 0.842, 0.173], "axis": [0, 0, 1]},
+    {"belt": [[-0.28, 0.85, 0.185, 0.5695], [0.6, 0.842, 0.185, 0.012]], "axis": [0, 0, 1], "d": 0.0042, "of": "linen"}
+  ]
+}

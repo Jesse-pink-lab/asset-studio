@@ -1,0 +1,8 @@
+Motion Capture Benchmark of Industrial Tasks for Ergonomic Assessment and European Historic Crafts
+Brenda Elizabeth Olivas-Padilla, Sotiris Manitsaris, Alina Glushkova, Dimitrios Menychtas (Centre for Robotics, MINES ParisTech, PSL Universite), version V01, 2021
+https://zenodo.org/records/6472155   DOI 10.5281/zenodo.6472155   Creative Commons Attribution 4.0 International (CC BY 4.0), read on the page on 28 December 2026
+From MasticCultivation.zip (45.6 MB, md5 91b8dd30add08a496384e84b367f224f), unpacked here one by one:
+MCSWS01G01R03.bvh   a mastic farmer sweeps the ground under the trees with a short broom, left hand on the knee, 11 s, 90 pictures a second (used)
+MCSWS01G01R04.bvh   the same, leaning on the forearm, 14.3 s (tried first)
+look/               all nine sweeping takes of two people, only looked at
+Changes: the first 0.17 s (T-pose and jump) are left out, bodies scaled, the movement is fitted to our figure and broom.

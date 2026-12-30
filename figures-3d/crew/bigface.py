@@ -1,0 +1,8 @@
+"""Our face at the size of the sharp faces, same camera, and both laid over each other. usage: bigface.py  -> crew/look/big_{front,portrait,side}.jpg (picture | ours | our outlines on the picture)"""
+import json, subprocess, sys; from pathlib import Path; import numpy as np, cv2
+here = Path(__file__).resolve().parent; sys.path.insert(0, str(here)); import compare
+CROP = json.loads((here / "look/crops.json").read_text()); K = 2; views = dict(front="b", portrait="a", side="c"); want = sys.argv[1:] or list(views)
+for n in want:
+    k = views[n]; w, h = compare.SIZE[k]; x0, x1, y0, y1 = CROP["face_" + n]; v = {**compare.V[k], "film": True}; v.pop("ref"); f, o = here / "build/_big.json", here / f"build/_big_{n}.png"; f.write_text(json.dumps(dict(models=[dict(man=True)], views=[v], w=w * K, h=h * K, files=[str(o)]))); subprocess.run(["node", "tools/look.mjs", str(here / "look/_s.jpg"), str(f)], cwd=here / "play", check=True, capture_output=True)
+    ours = cv2.imread(str(o))[y0 * K:y1 * K, x0 * K:x1 * K]; r = cv2.imread(str(here / f"refs/true_face_{n}.png")); H = 900; W = round(ours.shape[1] * H / ours.shape[0]); a, b = cv2.resize(r, (W, H), interpolation=cv2.INTER_AREA), cv2.resize(ours, (W, H), interpolation=cv2.INTER_AREA); cv2.imwrite(str(here / f"build/_bigc_{n}.png"), b); cv2.imwrite(str(here / f"build/_bigr_{n}.png"), a)
+    L = cv2.bilateralFilter(b, 9, 45, 9); e = cv2.Canny(cv2.cvtColor(L, cv2.COLOR_BGR2GRAY), 40, 100); x = (a * .85 + 25).clip(0, 255).astype(np.uint8); x[e > 0] = (255, 255, 0); cv2.imwrite(str(here / f"look/big_{n}.jpg"), np.hstack([a, b, x]), [cv2.IMWRITE_JPEG_QUALITY, 92]); print(n, a.shape)

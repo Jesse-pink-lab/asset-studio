@@ -1,0 +1,17 @@
+{
+  "kind": "object",
+  "title": "Besom",
+  "like": "assets/models/hand.glb#broom",
+  "what": "a besom broom, 1 metre 68 long, standing upright on its twigs: long straight round peeled hazel pole, at its lower end a flat fan of brown birch twigs bound tightly three times with split willow, the twig ends worn to an even edge",
+  "picture_note": "Pole up, twigs down.",
+  "matter": "ash",
+  "weight": 1.2,
+  "triangles": 8000,
+  "texture": 1024,
+  "stands": false,
+  "expect": {
+    "triangles": 17000
+  },
+  "hollow": true,
+  "look_in": false
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "object",
+  "title": "Scarecrow",
+  "what": "a medieval scarecrow: a rough pole with a crosspiece, a head of stuffed sackcloth without a face, an old brown woollen tunic hanging from the crosspiece, whole cloth without any holes, two sewn-on patches of paler wool on chest and hem, the hem frayed into threads, straw sticking out of sleeves and collar, a battered straw hat; about 1 metre 90 tall, pole cut off flat at the bottom",
+  "height": 1.9,
+  "matter": "straw",
+  "weight": 6,
+  "triangles": 7000,
+  "texture": 1024,
+  "stands": false,
+  "dense": false
+}

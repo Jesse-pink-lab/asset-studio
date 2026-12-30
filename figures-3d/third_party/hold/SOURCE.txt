@@ -1,0 +1,6 @@
+HOLD: Humanoid Omniskill Loco-manipulation Dataset
+RAI Institute and Boston Dynamics, October 2026
+https://github.com/rai-opensource/hold   Creative Commons Attribution 4.0 International (CC BY 4.0), read on the page on 28 December 2026
+Recorded with a Vicon system at 120 pictures a second. Files here:
+S0_normal_walk_0.bvh, shuffle_turn_in_place.bvh   the first six million bytes of each (about a minute)
+Not used in the village yet; art/motion/bvh.py reads them (hold:NAME).

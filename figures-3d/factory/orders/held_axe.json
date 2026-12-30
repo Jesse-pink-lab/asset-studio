@@ -1,0 +1,12 @@
+{
+  "kind": "object",
+  "title": "Splitting axe",
+  "like": "assets/models/hand.glb#axe",
+  "what": "a medieval splitting axe, 85 centimetres long, standing upright: narrow wedge-shaped forged iron head with a bright ground edge on one side and a flat poll on the other, on a long almost straight oval ash haft, darkened by sweat",
+  "picture_note": "It stands upright, the end of the handle down, seen so that head and handle are both clear.",
+  "matter": "ash",
+  "weight": 2.4,
+  "triangles": 4500,
+  "texture": 1024,
+  "stands": false
+}

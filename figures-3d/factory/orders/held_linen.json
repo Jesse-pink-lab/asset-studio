@@ -1,0 +1,11 @@
+{
+  "kind": "object",
+  "title": "Wet linen",
+  "like": "assets/models/hand.glb#linen",
+  "what": "one wet bed sheet of thick undyed linen, folded into a loose, nearly square bundle about 37 centimetres wide, 42 deep and 13 high: four or five heavy layers with soft rounded folds along the front, a crumpled top where hands have kneaded it, heavy with water, the layers sagging over each other, a few small soap bubbles in the creases; no board, no basket",
+  "matter": "linen",
+  "weight": 2.6,
+  "triangles": 3000,
+  "texture": 1024,
+  "stands": false
+}

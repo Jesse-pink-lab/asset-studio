@@ -1,0 +1,6 @@
+This picture will be cut out and placed as distant scenery in a real-time 3D scene, so it must follow these rules exactly:
+- It must look like a real telephoto photograph of real things: natural detail, natural irregularity, real materials, sharp from edge to edge, no blur, no film grain, no illustration, no 3D-render look.
+- Viewed exactly side-on and level (long lens, no perspective convergence, horizon at eye level).
+- The background behind and above everything is ONE perfectly flat, even, light grey (hex C8CCCA): no clouds, no gradient, no haze, no hills, no shadow on it, no vignette.
+- No text, no numbers, no flags, no brand names, no people, no frame, no watermark.
+- Light: late afternoon, low warm sun, clear soft air. Contrast moderate, colours natural and slightly muted.

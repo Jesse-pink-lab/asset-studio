@@ -1,0 +1,2 @@
+Films of people at work, from Wikimedia Commons, used to read movements (art/motion/watch.py). SOURCES.json has title, page, author and licence of every one.
+Those that were only looked at and led to no movement were deleted on 29 December 2026: rice_sohra, scythe_granny, story_morocco, split_logs, scythe_course, smith_hajdarzy, broom_film, smith_schmiede, story_yoruba, wringer, rhof_wash, mlaka. The pages in SOURCES.json still lead to them.

@@ -1,0 +1,12 @@
+{
+  "kind": "object",
+  "title": "Smith's hammer",
+  "like": "assets/models/hand.glb#hammer",
+  "what": "a blacksmith's cross-peen hammer, 40 centimetres long, standing upright: heavy forged iron head with one square, slightly rounded striking face and one wedge-shaped peen, bright and mushroomed at the edges from use; slender oval ash handle, dark and polished by the hand, wedged into the head",
+  "picture_note": "It stands upright, the end of the handle down, seen so that head and handle are both clear.",
+  "matter": "ash",
+  "weight": 1.6,
+  "triangles": 4000,
+  "texture": 1024,
+  "stands": false
+}

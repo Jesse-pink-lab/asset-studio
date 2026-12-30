@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Tavern cup",
+  "like": "assets/models/hand.glb#mug",
+  "picture": "factory/out/cup/picture.png",
+  "what": "a turned ash-wood drinking cup of the fourteenth century, 12 centimetres tall, slight belly, narrow foot, two fine turned lines, dark and greasy from use, empty",
+  "matter": "ash",
+  "weight": 0.2,
+  "triangles": 2400,
+  "texture": 512,
+  "hollow": true,
+  "stands": false
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "object",
+  "title": "Apple",
+  "what": "one single small old-variety apple, 6.5 centimetres across, red-cheeked on one side and yellow-green on the other, slightly flattened, faint russet round the stalk, a short thin stalk, one small scar",
+  "width": 0.066,
+  "matter": "fruit",
+  "weight": 0.115,
+  "triangles": 700,
+  "texture": 256,
+  "warts": false,
+  "smooth": 14
+}

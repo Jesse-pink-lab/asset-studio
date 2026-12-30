@@ -1,0 +1,10 @@
+{
+  "kind": "animal",
+  "what": "a small hardy medieval European red-and-white dairy cow: deep chestnut red coat with irregular white patches on flank and belly, lean bony hips and modest barrel, short pale curved horns with dark tips, ears held out sideways, broad dark grey muzzle, small modest udder, slender legs with cloven hooves, long tail with dark tuft hanging clear of the hind legs",
+  "legs": 4,
+  "height": 1.38,
+  "horns": true,
+  "matter": "fur",
+  "triangles": 12000,
+  "texture": 2048
+}

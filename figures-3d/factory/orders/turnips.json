@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "title": "Basket of turnips",
+  "what": "a low round wicker basket of brown willow, about 50 centimetres across and 28 high, heaped full with small white and purple turnips, tops cut short, some earth still on them",
+  "width": 0.52,
+  "matter": "wicker",
+  "weight": 16,
+  "texture": 2048,
+  "shape": "drum",
+  "parts": [
+    {"basket": [0.38, 0.48], "high": 0.215, "withy": 0.009, "stakes": 24, "full": true},
+    {"heap": "turnip", "at": [0, 0.175, 0], "across": 0.468, "size": [0.066, 0.09], "high": 0.08, "of": "plant"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "movement",
+  "title": "Churning butter",
+  "who": "dairywoman",
+  "job": "churn",
+  "words": "a woman stands before a butter churn and works the dash up and down with both hands, 55 strokes a minute, about 26 centimetres each; now and then she looks up",
+  "needs": [
+    "churn",
+    "dash"
+  ]
+}

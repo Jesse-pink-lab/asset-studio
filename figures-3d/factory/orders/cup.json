@@ -1,0 +1,11 @@
+{
+  "kind": "object",
+  "title": "Turned cup",
+  "what": "a small turned ash-wood drinking cup of the fourteenth century, about 11 centimetres tall, thin wall, slight belly, narrow foot, two fine turned lines, dark and greasy from use, empty",
+  "height": 0.11,
+  "matter": "ash",
+  "weight": 0.055,
+  "triangles": 2000,
+  "hollow": true,
+  "texture": 512
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Haystack",
+  "what": "a tall round medieval haystack about four metres high: densely packed grey-gold hay, slightly egg-shaped with a pointed weather-worn top, the pole sticking out a little at the peak, held by a few twisted straw ropes, loose hay lying round its foot, one side cut away in steps with a hay knife",
+  "height": 4.0,
+  "matter": "hay",
+  "weight": 520,
+  "triangles": 7000,
+  "texture": 2048,
+  "call_it": "haystack",
+  "dense": 0.13,
+  "stands": true
+}

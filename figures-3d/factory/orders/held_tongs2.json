@@ -1,0 +1,16 @@
+{
+  "kind": "object",
+  "title": "Smith's tongs",
+  "model": "assets/models/hand.glb#tongs2",
+  "without": [
+    "glow"
+  ],
+  "seen_from": [
+    80,
+    20
+  ],
+  "what": "a smith's long flat-jawed tongs of hand-forged iron, dark scale, brighter where the hand slides and at the jaws, a rivet at the crossing, an iron ring round the reins",
+  "matter": "iron",
+  "weight": 1.1,
+  "texture": 1024
+}

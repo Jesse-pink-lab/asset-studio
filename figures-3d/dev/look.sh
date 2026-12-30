@@ -1,0 +1,3 @@
+#!/bin/sh
+# Blender preview of a parts file: dev/look.sh PARTS.npz OUT.png WxH "az,el,dist,tx,ty,tz,fov" ...
+"/c/Program Files/Blender Foundation/Blender 5.2/blender.exe" -b --factory-startup -P art/look.py -- "$@" 2>&1 | grep -i "saved\|error\|Traceback" || true

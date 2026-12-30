@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Harbour rescuer</title>
+<style>
+:root{color-scheme:dark}
+html,body{margin:0;height:100%;overflow:hidden;background:#8b9a99;font:15px/1.45 "Segoe UI",system-ui,sans-serif;color:#f4efe6}
+canvas{display:block;width:100vw;height:100vh;touch-action:none;outline:0;cursor:grab}canvas:active{cursor:grabbing}
+#load{position:fixed;inset:0;display:grid;place-items:center;background:#1b2638;transition:opacity .8s;z-index:3}#load.off{opacity:0;pointer-events:none}
+#load p{margin:0;letter-spacing:.01em}#load b{font-weight:600;color:#f0a14b}
+#help{position:fixed;left:max(18px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));padding:11px 15px;border-radius:10px;background:rgba(20,29,45,.62);backdrop-filter:blur(7px);transition:opacity .6s;pointer-events:none;max-width:calc(100vw - 36px)}
+#help.faint{opacity:.28}#help.off{opacity:0}
+#help span{white-space:nowrap;margin-right:16px}#help kbd{font:600 13px/1 "Segoe UI",system-ui,sans-serif;padding:3px 7px;border-radius:5px;background:rgba(240,161,75,.92);color:#1b2638;margin-right:5px}
+@media (max-width:700px){#help{font-size:13px}#help span{display:inline-block;margin-bottom:5px}}
+</style>
+</head>
+<body>
+<canvas tabindex="0" aria-label="A man in an orange rescue vest on a harbour pier. Use the keys shown to move him."></canvas>
+<div id="help"><span><kbd>W A S D</kbd>walk</span><span><kbd>Shift</kbd>run</span><span><kbd>drag</kbd>look round</span><span><kbd>wheel</kbd>nearer, farther</span><span><kbd>C</kbd>close-up</span><span><kbd>Q</kbd>greet</span><span><kbd>E</kbd>radio</span><span><kbd>1 2 3</kbd>the views of your picture</span><span><kbd>M</kbd>sound</span><span><kbd>H</kbd>hide this</span></div>
+<div id="load"><p>Getting ready: <b>starting</b></p></div>
+<!--ASSETS-->
+<script type="module">/*BUNDLE*/</script>
+</body>
+</html>

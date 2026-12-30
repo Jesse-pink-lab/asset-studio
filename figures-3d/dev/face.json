@@ -1,0 +1,1 @@
+{"model": "assets/models/folk/farmer2.glb", "clip": "tell", "from": 0, "at": [0.08, 1.235, 0.1], "dist": 1.1, "rise": 0.02, "angle": -20, "fov": 14, "hour": 14.2, "player": true, "log": false, "temper": "teller", "rest": "", "follow": false, "above": 0.08}

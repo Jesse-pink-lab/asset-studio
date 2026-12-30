@@ -1,0 +1,30 @@
+{
+  "kind": "object",
+  "what": "village stocks: two heavy oak planks between two squared posts, one above the other, with four smooth round holes for two pairs of ankles where they meet, the upper plank hinged with iron on the left, on the right an iron hasp with a small black iron padlock hanging by its shackle from a staple; behind it a low plank bench; posts and bench stand on two heavy squared runners lying flat on the ground; all the wood evenly weathered silver-grey oak with straight grain, the same colour everywhere, also round the holes and inside them, clean sawn holes with softly rounded rims",
+  "width": 1.17,
+  "matter": "oak",
+  "weight": 50,
+  "parts": [
+    {"board": [0.11, 0.725, 0.11], "at": [0.53, 0.4375, 0], "mirror": "x", "round": 0.012},
+    {"board": [1.0, 0.17, 0.062], "at": [0, 0.375, 0.0], "round": 0.007, "holes": [{"at": [-0.33, 0.086], "d": 0.098}, {"at": [-0.15, 0.086], "d": 0.098}, {"at": [0.15, 0.086], "d": 0.098}, {"at": [0.33, 0.086], "d": 0.098}]},
+    {"board": [1.0, 0.17, 0.06], "at": [0, 0.549, 0.001], "round": 0.007, "holes": [{"at": [-0.33, -0.088], "d": 0.098}, {"at": [-0.15, -0.088], "d": 0.098}, {"at": [0.15, -0.088], "d": 0.098}, {"at": [0.33, -0.088], "d": 0.098}]},
+    {"board": [0.036, 0.15, 0.008], "at": [-0.43, 0.392, 0.0335], "of": "iron", "round": 0.002, "rough": 0.2},
+    {"board": [0.036, 0.15, 0.008], "at": [-0.43, 0.548, 0.0335], "of": "iron", "round": 0.002, "rough": 0.2},
+    {"rod": [[-0.455, 0.468, 0.041], [-0.405, 0.468, 0.041]], "d": 0.014, "of": "iron", "rough": 0},
+    {"board": [0.034, 0.19, 0.007], "at": [0.43, 0.505, 0.0335], "of": "iron", "round": 0.002, "rough": 0.2},
+    {"hoop": 0.0125, "at": [0.43, 0.432, 0.042], "axis": [1, 0, 0], "d": 0.006, "of": "iron"},
+    {"hoop": 0.0135, "at": [0.43, 0.416, 0.0475], "axis": [0, 0, 1], "d": 0.0055, "of": "iron"},
+    {"board": [0.04, 0.036, 0.017], "at": [0.43, 0.387, 0.0475], "of": "iron", "round": 0.006, "rough": 0.1},
+    {"turned": [[0.0045, 0], [0.0045, 0.003]], "at": [0.43, 0.387, 0.055], "axis": [0, 0, 1], "sides": 10, "of": "iron"},
+    {"turned": [[0.0065, 0], [0.0045, 0.004]], "at": [-0.43, 0.335, 0.036], "axis": [0, 0, 1], "sides": 8, "of": "iron"},
+    {"turned": [[0.0065, 0], [0.0045, 0.004]], "at": [-0.43, 0.42, 0.036], "axis": [0, 0, 1], "sides": 8, "of": "iron"},
+    {"turned": [[0.0065, 0], [0.0045, 0.004]], "at": [-0.43, 0.515, 0.036], "axis": [0, 0, 1], "sides": 8, "of": "iron"},
+    {"turned": [[0.0065, 0], [0.0045, 0.004]], "at": [-0.43, 0.605, 0.036], "axis": [0, 0, 1], "sides": 8, "of": "iron"},
+    {"turned": [[0.0065, 0], [0.0045, 0.004]], "at": [0.43, 0.58, 0.036], "axis": [0, 0, 1], "sides": 8, "of": "iron"},
+    {"turned": [[0.0065, 0], [0.0045, 0.004]], "at": [0.43, 0.52, 0.036], "axis": [0, 0, 1], "sides": 8, "of": "iron"},
+    {"board": [0.13, 0.085, 0.74], "at": [0.53, 0.0425, -0.255], "mirror": "x", "round": 0.012},
+    {"board": [1.06, 0.045, 0.25], "at": [0, 0.42, -0.42], "round": 0.008},
+    {"board": [0.05, 0.33, 0.19], "at": [0.5, 0.243, -0.42], "mirror": "x", "round": 0.007},
+    {"board": [0.96, 0.07, 0.03], "at": [0, 0.27, -0.42], "round": 0.004}
+  ]
+}

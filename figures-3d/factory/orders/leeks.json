@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Leeks",
+  "what": "a small clump of three growing leeks standing upright close together, about 45 centimetres tall, white stems at the bottom, long flat blue-green leaves fanning out to two sides and bending over at the tips; cut off flat below at ground level",
+  "height": 0.45,
+  "matter": "plant",
+  "weight": 0.6,
+  "triangles": 2600,
+  "texture": 512,
+  "call_it": "vegetable",
+  "warts": false,
+  "stands": false
+}

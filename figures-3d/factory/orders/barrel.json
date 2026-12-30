@@ -1,0 +1,9 @@
+{
+  "kind": "object",
+  "title": "Barrel",
+  "what": "a small oak barrel standing upright, about 78 centimetres tall, bulging staves, bound at both ends and beside the belly with split-wood hoops tied with willow bark, flat recessed head with a wooden bung, dark wine stains running down from the bung, dry and grey on the weather side",
+  "height": 0.78,
+  "matter": "oak",
+  "weight": 34,
+  "triangles": 5000
+}

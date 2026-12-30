@@ -1,0 +1,88 @@
+{
+ "smith": [
+  "hammer"
+ ],
+ "farmer2": [
+  "tell",
+  "scythe",
+  "shoulder",
+  "walk",
+  "rest"
+ ],
+ "carter2": [
+  "idle",
+  "drink",
+  "walk",
+  "rest"
+ ],
+ "miller": [
+  "haul",
+  "call",
+  "rest"
+ ],
+ "carter": [
+  "chop",
+  "talk",
+  "drink",
+  "lead",
+  "rest"
+ ],
+ "woman2": [
+  "talk",
+  "basket",
+  "basket_rest"
+ ],
+ "goodwife": [
+  "gossip",
+  "hoe",
+  "walk",
+  "rest"
+ ],
+ "goodwife2": [
+  "sell",
+  "wash"
+ ],
+ "woman3": [
+  "sell",
+  "hoe"
+ ],
+ "farmer3": [
+  "drink",
+  "lean",
+  "walk",
+  "rest"
+ ],
+ "maid": [
+  "browse",
+  "crank",
+  "tray",
+  "tray_rest"
+ ],
+ "monk": [
+  "idle",
+  "pray",
+  "rest"
+ ],
+ "farmer": [
+  "talk",
+  "scythe",
+  "shoulder",
+  "fish"
+ ],
+ "boy": [
+  "lute"
+ ],
+ "girl": [
+  "listen"
+ ],
+ "woman": [
+  "sweep",
+  "rest"
+ ],
+ "girl2": [
+  "ring"
+ ],
+ "boy2": [
+  "ring"
+ ]
+}

@@ -1,0 +1,140 @@
+Carnegie Mellon University Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu (created with funding from NSF EIA-0196217).
+BVH conversion by B. Hahne, cgspeed.com, mirrored at github.com/una-dinosauria/cmu-mocap. CMU and the converter place no restrictions on use.
+
+What each recording is (subject_take):
+07_01  walk
+111_36  Walk and carry
+13_04  sit on stepstool, chin in hand
+13_23  sweep floor
+14_16  sweep floor
+14_30  sit on stepstool, ankle on other knee, hand on chin
+14_31  sit on stepstool, stand up
+16_35  run/jog
+18_08  conversation - explain with hand gestures (2 subjects - subject A)
+19_08  conversation - explain with hand gestures (2 subjects - subject B)
+26_09  bend, pick up
+35_01  walk
+40_10  wait for bus
+40_11  wait for bus
+54_01  monkey (human subject)
+62_07  hammering a nail
+62_08  hammering a nail
+62_10  hammering sequence
+62_21  coiling a rope
+70_03  carry 19.5lb suitcase
+70_07  carry 19.5lb suitcase
+75_19  medium sit
+79_01  chopping wood
+79_04  digging
+79_14  making dough
+79_16  buying something
+79_17  playing violin
+79_25  moving heavy box
+79_30  pushing a swing
+79_33  chug a beer
+79_34  fishing
+79_35  fishing
+79_38  drinking water
+79_43  painting
+79_55  sweeping
+79_87  raking
+79_89  holding a baby
+79_90  washing
+79_95  rowing
+80_05  digging a hole
+80_06  paying for something
+80_09  planting a flower
+80_12  fishing
+80_14  teaching
+80_17  hand mixing dough
+80_19  pushing broom
+80_21  pushing swing
+80_29  chugging
+80_34  rake leaves
+80_36  violin
+80_48  arguing
+80_61  sweeping
+80_71  chopping wood
+82_05  sitting on ground relaxing
+82_08  stand still; casual walk forward
+82_11  normal walk forward
+02_01  walk
+05_01  walk
+08_04  slow walk
+104_19  CasualWalk
+10_04  walk
+111_35  Walk
+113_25  Walk
+114_03  Range of motion
+12_01  walk
+132_45  Walk Slow
+13_05  sit on stepstool, hands against chin, fidget, stand up
+13_09  drink soda
+13_14  laugh
+13_16  laugh
+141_19  Walk
+143_32  Walk
+14_18  laugh
+14_37  drink soda
+16_15  walk
+16_21  walk
+17_06  whistle, walk jauntily
+17_07  whistle, walk jauntily
+18_09  conversation - explain with hand gestures, walk (2 subjects - subject A)
+18_10  quarrel - angry hand gestures (2 subjects - subject A)
+18_12  friends meet, hang out; A sits, B joins A (2 subjects - subject A)
+19_09  conversation - explain with hand gestures, walk (2 subjects - subject B)
+19_10  quarrel - angry hand gestures (2 subjects - subject B)
+19_12  friends meet, hang out; A sits, B joins A (2 subjects - subject B)
+20_09  nursery rhyme - ring around the rosey (2 subjects - subject A)
+20_13  blind man's bluff (blindfold tag) (2 subjects - subject A)
+21_09  nursery rhyme - ring around the rosey (2 subjects - subject B)
+21_13  blind man's bluff (blindfold tag) (2 subjects - subject B)
+22_08  hold hands, swing arms, walk (2 subjects - subject A)
+22_13  A passes soda to B; both drink (2 subjects - subject A)
+22_21  conversation - B pounds high stool, points at A (2 subjects - subject A)
+23_08  hold hands, swing arms, walk (2 subjects - subject B)
+23_13  A passes soda to B; both drink (2 subjects - subject B)
+23_21  conversation - B pounds high stool, points at A (2 subjects - subject B)
+26_11  bend, lift
+27_01  walk
+32_01  walk
+38_01  walk
+45_01  walk
+47_01  walk forward, turn around, walk back
+49_01  walk
+75_13  hopscotch
+91_01  Walk digital figure eight
+91_03  Walk figure eight
+91_10  SlowWalk
+91_18  CarefulWalk LookingAround
+91_22  CasualQuickWalk
+91_29  NormalWalk
+91_31  NormalWalk
+08_01  walk
+08_06  walk
+13_26  direct traffic, wave
+18_11  quarrel - angry hand gestures (2 subjects - subject A)
+19_11  quarrel - angry hand gestures (2 subjects - subject B)
+26_05  Alaska vacation
+26_06  Alaska vacation
+27_04  Alaskan vacation
+27_08  Alaskan vacation
+27_09  Alaskan vacation
+28_03  Alaskan vacation
+28_07  Alaskan vacation
+29_04  Alaskan vacation
+29_05  Alaskan vacation
+29_09  Alaskan vacation
+30_03  Alaskan vacation
+30_04  Alaskan vacation
+30_09  Alaskan vacation
+31_03  Alaskan vacation
+31_07  Alaskan vacation
+32_05  Alaskan vacation
+80_43  happy
+80_44  laughing
+91_04  Walking
+91_21  acheyWalk
+91_27  SlowWalk
+91_34  NormalWalk

@@ -1,0 +1,34 @@
+# comes from the release page
+/assets/
+/art/refs/
+/art/fit/
+/art/tex/
+/art/skin/
+/art/studio/
+/art/hero/tex/
+/crew/refs/
+/crew/sound/source/
+
+# is made by the tools
+/.clay/
+/dist/
+/captures/
+/art/build/
+/art/logs/
+/factory/out/
+/crew/build/
+/crew/play/node_modules/
+/crew/play/dist/
+/crew/play/build/
+/crew/play/.chrome*/
+__pycache__/
+
+# other people's models and recordings
+/third_party/*/*
+!/third_party/*/SOURCE.txt
+!/third_party/footage/README.txt
+!/third_party/footage/SOURCES.json
+!/third_party/vegetation/fetch.py
+
+# the project above leaves these out; here one belongs to it
+!/rescuer/rescuer.blend

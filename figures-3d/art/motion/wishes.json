@@ -1,0 +1,23 @@
+{
+ "sweep": ["A person sweeps the floor with a broom, holding the broomstick with both hands, slowly stepping forward.", 8],
+ "scythe": ["A person mows grass with a scythe, swinging both arms in a wide arc from right to left, stepping forward slowly.", 8],
+ "hoe": ["A person works in a garden with a long-handled hoe, bending forward and pulling the soil towards themselves again and again.", 8],
+ "chop": ["A person chops firewood with an axe, raising it above the head with both hands and swinging it down onto a log.", 8],
+ "crank": ["A person stands and turns a crank handle in circles with both hands.", 6],
+ "wash": ["A person kneels on the ground and scrubs clothes in the water with both hands, leaning forward and back.", 8],
+ "sack": ["A person walks carrying a heavy sack on the right shoulder, holding it with the right hand.", 8],
+ "lift": ["A person bends down, picks up a heavy sack from the ground and lifts it onto the shoulder.", 6],
+ "drink": ["A person sits on a chair, lifts a mug with the right hand, drinks, and puts it down on the table.", 8],
+ "tell": ["A person sits at a table and tells a story, gesturing with both hands and laughing.", 8],
+ "talk": ["A person stands and talks to a friend, gesturing calmly with one hand.", 8],
+ "gossip": ["A person stands listening to someone, nods, shifts weight and laughs.", 8],
+ "sell": ["A market seller stands behind a counter, shows goods with an open hand and calls out to customers.", 8],
+ "pump": ["A person stands and pulls a lever down and up again and again with the right hand.", 6],
+ "walk": ["A person walks forward calmly at a relaxed pace.", 6],
+ "stroll": ["An older person walks slowly with small steps, looking around.", 8],
+ "basket": ["A person walks forward carrying a basket on the left arm.", 6],
+ "run": ["A child runs happily.", 5],
+ "lean": ["A person stands leaning on a long staff with both hands, looking into the distance and shifting weight.", 10],
+ "lead": ["A person walks forward slowly, leading a horse by the reins with the right hand held out to the side.", 6],
+ "pray": ["A monk walks slowly with folded hands and a bowed head.", 6]
+}

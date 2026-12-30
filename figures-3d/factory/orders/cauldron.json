@@ -1,0 +1,10 @@
+{
+  "kind": "object",
+  "picture": "art/refs/obj_cauldron.png",
+  "what": "a cast bronze cooking cauldron on three short stout legs, round-bellied, with a flared rim, two small angular lugs at the rim and a hand-forged iron bail handle standing upright above it. The outside is blackened by soot, with the bronze showing brown-gold at the rim and where it has been rubbed.",
+  "height": 0.6,
+  "matter": "bronze",
+  "weight": 14,
+  "triangles": 8000,
+  "hollow": true
+}

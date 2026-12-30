@@ -13,6 +13,7 @@ This is a careful reading of the licences, not legal advice.
 | Cloth, leather, metal in `assets/characters/tex` | [Poly Haven](https://polyhaven.com), [ambientCG](https://ambientcg.com) | CC0 | nothing |
 | `assets/characters/mpfb.zip` | [MPFB 2.0.18](https://static.makehumancommunity.org/mpfb.html), Joel Palmius and others, unchanged | [GPL 3 or later](LICENSES/GPL-3.0.txt) for the program, CC0 for the bodies it makes | Pass the licence on with the program |
 | `studio/people/paintings` | painted by ChatGPT's image model over our own renders | the output belongs to the maker | Do not claim it was painted by hand |
+| `figures-3d` | the 3D rescuer and the village: recordings, films, scans, sounds, Google's body model and more | see [figures-3d/CREDITS.md](figures-3d/CREDITS.md) | Names, two groups of movements with extra rules and the rule for the village program stand there |
 | All other code and settings files | the owner of this repository | no licence chosen yet: all rights reserved, shared with friends to try | Ask before you pass it on or publish it |
 
 `rights.json` beside every finished figure lists what went into that one.

@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "title": "Apple in the hand",
+  "like": "assets/models/hand.glb#apple",
+  "picture": "factory/out/apple/picture.png",
+  "what": "one single small old-variety apple, 6.5 centimetres across, red-cheeked on one side and yellow-green on the other, faint russet round the stalk, a short thin stalk",
+  "matter": "fruit",
+  "weight": 0.13,
+  "triangles": 900,
+  "texture": 256,
+  "warts": false,
+  "smooth": 14,
+  "stands": false
+}

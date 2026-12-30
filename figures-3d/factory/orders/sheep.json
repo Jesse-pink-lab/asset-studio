@@ -1,0 +1,10 @@
+{
+  "kind": "animal",
+  "what": "a small old European medieval hill sheep: dense dirty cream-white short-shorn wool fleece with lanolin yellowing and slight mud on the belly, bare dark brown face and ears held out sideways, slender dark brown legs with neat cloven hooves, no horns, short woollen tail hanging clear of the hind legs",
+  "legs": 4,
+  "height": 0.78,
+  "matter": "wool",
+  "triangles": 10000,
+  "texture": 2048,
+  "ears": 32
+}

@@ -1,0 +1,5 @@
+Orthographic reference sheet for 3D modelling of one animal: a rust-brown farmyard hen with a small red comb and yellow legs.
+Wide landscape canvas, plain flat light-grey background, soft even shadowless light from all sides, no ground, no cast shadow. Two views of the SAME individual at the same scale with clear margins, not touching or overlapping:
+- left two thirds: exact side view, whole animal, facing the right edge of the picture, standing square and still on both legs, the near leg covering the far one, wings folded;
+- right third: exact front view of the same animal standing square, facing the camera.
+Telephoto lens, no perspective distortion, every part of the animal inside the frame. Photographic realism, natural coat with real hair or feather direction and slight dirt from outdoor farm life, matte, no harness, no collar, no tag. No text, no labels, no borders.

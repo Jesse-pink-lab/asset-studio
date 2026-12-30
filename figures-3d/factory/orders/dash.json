@@ -1,0 +1,135 @@
+{
+  "kind": "object",
+  "what": "the plunger of a butter churn, standing upright: a long straight smooth round pole of pale ash wood, just under 1 metre long and as thick as a thumb, polished dark by hands in its upper half, with a flat round wooden disc with six drilled holes fixed to its lower end",
+  "height": 0.98,
+  "matter": "ash",
+  "weight": 0.7,
+  "title": "Churn dash",
+  "stands": false,
+  "box": [
+    0.17,
+    0.98,
+    0.17
+  ],
+  "parts": [
+    {
+      "rod": [
+        [
+          0,
+          0.004,
+          0
+        ],
+        [
+          0.001,
+          0.5,
+          0
+        ],
+        [
+          0,
+          0.978,
+          0
+        ]
+      ],
+      "d": [
+        0.031,
+        0.03,
+        0.028
+      ],
+      "rough": 0.15
+    },
+    {
+      "turned": [
+        [
+          0.076,
+          0
+        ],
+        [
+          0.081,
+          0.004
+        ],
+        [
+          0.081,
+          0.019
+        ],
+        [
+          0.076,
+          0.023
+        ]
+      ],
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "sides": 40,
+      "rough": 0.1,
+      "holes": [
+        {
+          "at": [
+            0.0442,
+            0.0255
+          ],
+          "d": 0.02
+        },
+        {
+          "at": [
+            0.0,
+            0.051
+          ],
+          "d": 0.02
+        },
+        {
+          "at": [
+            -0.0442,
+            0.0255
+          ],
+          "d": 0.02
+        },
+        {
+          "at": [
+            -0.0442,
+            -0.0255
+          ],
+          "d": 0.02
+        },
+        {
+          "at": [
+            -0.0,
+            -0.051
+          ],
+          "d": 0.02
+        },
+        {
+          "at": [
+            0.0442,
+            -0.0255
+          ],
+          "d": 0.02
+        }
+      ]
+    },
+    {
+      "turned": [
+        [
+          0.025,
+          0.021
+        ],
+        [
+          0.023,
+          0.036
+        ],
+        [
+          0.017,
+          0.042
+        ]
+      ],
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "sides": 20,
+      "rough": 0.1
+    }
+  ]
+}

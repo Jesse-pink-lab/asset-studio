@@ -1,0 +1,11 @@
+{
+  "kind": "object",
+  "title": "Cooking pot",
+  "what": "a round-bellied medieval cooking pot of coarse grey-brown earthenware without glaze, about 24 centimetres tall, everted rim, sagging rounded base, fingermarks, black soot clouds on the lower half",
+  "height": 0.24,
+  "matter": "clay",
+  "weight": 1.5,
+  "triangles": 3500,
+  "hollow": true,
+  "look_in": false
+}

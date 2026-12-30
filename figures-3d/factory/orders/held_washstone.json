@@ -1,0 +1,11 @@
+{
+  "kind": "object",
+  "title": "Washing stone",
+  "like": "assets/models/hand.glb#washstone",
+  "what": "a flat river stone used for washing linen, about 67 centimetres wide, 53 deep and 16 high, its top worn smooth and slightly hollow, wet and dark, a little green algae low on the sides",
+  "matter": "stone",
+  "weight": 95,
+  "triangles": 1800,
+  "texture": 1024,
+  "stands": false
+}

@@ -1,0 +1,89 @@
+{
+  "kind": "person",
+  "title": "Potter",
+  "face": "a thin man of about fifty-five with a long narrow weathered face, deep lines beside the mouth, crow's feet, a slightly hooked nose, grey-blue eyes, high forehead, thin grey hair cut at ear length, two weeks of grey stubble, a smear of dried clay on one cheekbone",
+  "what": "a thin potter of about fifty-five around the year 1340. He wears a faded ochre-brown coarse wool tunic with the sleeves pushed up to the elbows, hand-stitched seams, splashes of dried grey clay on chest and sleeves. Over it a long waist apron of undyed heavy linen, stiff with dried grey and orange clay, wiped hand marks on both hips. Grey-brown wool hose, darned at one knee. Worn brown leather ankle shoes dusted with clay. Thin grey hair. Wiry forearms and hands with dry clay in the creases.",
+  "eyes": "blue",
+  "height": 1.73,
+  "cut": "TUNIC",
+  "shape": {
+    "belly": -1.6,
+    "waist": -1.4,
+    "arm": -0.6,
+    "bust": -0.8,
+    "shoulder": -0.2
+  },
+  "main": {
+    "hem": 0.5,
+    "cuff": 0.84,
+    "tight": 0.043,
+    "push": 0.03,
+    "color": [
+      0.2,
+      0.13,
+      0.06
+    ]
+  },
+  "steps": [
+    [
+      "collar",
+      {
+        "color": [
+          0.66,
+          0.62,
+          0.54
+        ]
+      }
+    ],
+    [
+      "apron",
+      {
+        "color": [
+          0.5,
+          0.46,
+          0.38
+        ],
+        "end": 0.38,
+        "spread": 0.26
+      }
+    ],
+    [
+      "legs",
+      {
+        "color": [
+          0.12,
+          0.1,
+          0.08
+        ],
+        "top": 0.62
+      }
+    ],
+    [
+      "shoes",
+      {
+        "color": [
+          0.13,
+          0.065,
+          0.032
+        ]
+      }
+    ],
+    [
+      "hair",
+      {}
+    ],
+    [
+      "bare",
+      {
+        "sleeve": 0.74,
+        "neck_low": 1.34
+      }
+    ]
+  ],
+  "does": [
+    "walk",
+    "rest",
+    "chat",
+    "call"
+  ]
+}

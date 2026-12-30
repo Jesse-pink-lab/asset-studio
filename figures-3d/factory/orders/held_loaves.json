@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Baker's basket",
+  "model": "assets/models/hand.glb#loaves",
+  "seen_from": [
+    30,
+    25
+  ],
+  "what": "a shallow round baker's basket of coiled straw and split willow heaped with round brown loaves of bread, crusts cracked and dusted with flour",
+  "matter": "wicker",
+  "weight": 4,
+  "texture": 1024
+}

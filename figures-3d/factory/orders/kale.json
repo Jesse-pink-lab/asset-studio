@@ -1,0 +1,13 @@
+{
+  "kind": "object",
+  "title": "Curly kale",
+  "what": "one single tall curly kale plant, about 62 centimetres tall: a thick knobbly pale stem, bare at the bottom, and above it a dense round head of big dark blue-green leaves with tightly crimped edges, arching outwards; a few drops of dew; cut off flat below at ground level",
+  "height": 0.62,
+  "matter": "plant",
+  "weight": 1.1,
+  "triangles": 5000,
+  "texture": 1024,
+  "call_it": "vegetable",
+  "warts": false,
+  "stands": false
+}

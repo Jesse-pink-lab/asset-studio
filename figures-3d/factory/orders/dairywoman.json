@@ -1,0 +1,102 @@
+{
+  "kind": "person",
+  "title": "Dairywoman",
+  "face": "a sturdy woman of about forty-five with a broad friendly face, red cheeks with fine veins, hazel eyes, a short round nose, laugh lines, a few freckles, light brown hair parted in the middle and combed flat back",
+  "what": "a sturdy dairywoman of about forty-five around the year 1340. She wears a sage-green hand-woven wool kirtle of good thick cloth with the sleeves pushed up to the elbows, hand-stitched seams and a slightly damp, dusty hem. A white linen smock shows at the neckline with a fine gathered edge. A clean white linen apron, creased, with faint milk stains, tied with a linen band. On her head a close white linen coif with fine seams covering her hair, tied under the chin with a narrow linen string. Brown leather shoes. Strong bare forearms, reddened working hands.",
+  "eyes": "hazel",
+  "height": 1.62,
+  "cut": "GOWN",
+  "shape": {
+    "waist": 3.0,
+    "belly": 2.0,
+    "hip": 1.2,
+    "under": 1.2,
+    "arm": 0.9,
+    "thigh": 0.6
+  },
+  "main": {
+    "wide": 0.44,
+    "deep": 0.41,
+    "cuff": 0.84,
+    "tight": 0.04,
+    "push": 0.03,
+    "color": [
+      0.115,
+      0.15,
+      0.085
+    ]
+  },
+  "steps": [
+    [
+      "collar",
+      {
+        "color": [
+          0.66,
+          0.62,
+          0.54
+        ],
+        "neck": [
+          0.092,
+          0.058,
+          0.09
+        ]
+      }
+    ],
+    [
+      "apron",
+      {
+        "color": [
+          0.62,
+          0.58,
+          0.49
+        ],
+        "end": 0.24,
+        "spread": 0.27
+      }
+    ],
+    [
+      "coif",
+      {
+        "color": [
+          0.66,
+          0.62,
+          0.54
+        ]
+      }
+    ],
+    [
+      "legs",
+      {
+        "color": [
+          0.3,
+          0.27,
+          0.22
+        ],
+        "top": 0.32
+      }
+    ],
+    [
+      "shoes",
+      {
+        "color": [
+          0.13,
+          0.065,
+          0.032
+        ],
+        "height": 0.1
+      }
+    ],
+    [
+      "bare",
+      {
+        "sleeve": 0.74,
+        "neck_low": 1.27
+      }
+    ]
+  ],
+  "does": [
+    "walk",
+    "rest",
+    "chat"
+  ]
+}

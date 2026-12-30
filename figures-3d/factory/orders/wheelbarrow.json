@@ -1,0 +1,25 @@
+{
+  "kind": "object",
+  "title": "Oak Wheelbarrow",
+  "what": "A wooden wheelbarrow 190 centimetres long, with two tapering ash shafts running forward to an iron axle. One oak wheel with eight spokes, a turned hub and a thick bare wooden rim. An empty oak tray with a broad plank floor and four pegged sides rests on two crossbeams. Two square legs joined by a stretcher support the rear. Weathered grey-brown oak, polished handgrips, dried mud on the wheel and feet. No iron tyre.",
+  "longest": 1.9,
+  "matter": "oak",
+  "weight": 41,
+  "stands": true,
+  "hollow": true,
+  "parts": [
+    {"rod": [[0.3129, 0.583, -0.945], [0.2927, 0.552, -0.79], [0.2849, 0.54, -0.73], [0.2355, 0.464, -0.35], [0.1562, 0.342, 0.26], [0.09965, 0.255, 0.695], [0.09146, 0.2424, 0.758]], "d": [0.044, 0.046, 0.074, 0.078, 0.078, 0.078, 0.074], "of": "ash", "mirror": "x", "rough": 0.22},
+    {"board": [0.55, 0.06, 0.072], "at": [0, 0.52735, -0.35067], "turn": [11.31, 0, 0], "round": 0.005},
+    {"board": [0.45, 0.06, 0.072], "at": [0, 0.40479, 0.2622], "turn": [11.31, 0, 0], "round": 0.005},
+    {"board": [0.56, 0.03, 0.86], "at": [0, 0.50579, -0.04903], "turn": [11.31, 0, 0], "round": 0.004, "rough": 0.35},
+    {"board": [0.026, 0.206, 0.86], "at": [0.264, 0.61463, -0.02726], "turn": [11.31, 0, 0], "round": 0.004, "mirror": "x", "rough": 0.35},
+    {"board": [0.516, 0.201, 0.026], "at": [0, 0.53235, 0.37645], "turn": [11.31, 0, 0], "round": 0.003, "rough": 0.35},
+    {"board": [0.516, 0.201, 0.026], "at": [0, 0.69395, -0.43155], "turn": [11.31, 0, 0], "round": 0.003, "rough": 0.35},
+    {"board": [0.056, 0.432, 0.062], "at": [0.2355, 0.216, -0.35], "round": 0.005, "mirror": "x", "rough": 0.35},
+    {"board": [0.431, 0.052, 0.036], "at": [0, 0.14, -0.35], "round": 0.004},
+    {"rod": [[-0.151, 0.255, 0.695], [0.151, 0.255, 0.695]], "d": 0.036, "of": "iron", "rough": 0},
+    {"turned": [[0.0195, 0], [0.046, 0], [0.054, 0.008], [0.058, 0.025], [0.065, 0.034], [0.065, 0.07], [0.058, 0.079], [0.054, 0.096], [0.046, 0.104], [0.0195, 0.104], [0.0195, 0]], "at": [-0.052, 0.255, 0.695], "axis": [1, 0, 0], "rough": 0},
+    {"rod": [[0, 0.312, 0.695], [0, 0.38, 0.695], [0, 0.466, 0.695]], "d": [0.034, 0.029, 0.026], "times": 8, "spin": [45, 0, 0], "about": [0, 0.255, 0.695], "rough": 0.18},
+    {"hoop": 0.229, "at": [0, 0.255, 0.695], "axis": [1, 0, 0], "d": [0.064, 0.052], "rough": 0.16}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "title": "Horse collar",
+  "what": "a medieval padded draught-horse collar standing upright, seen from the front: a closed pear-shaped ring, narrow at the top and wide at the bottom, about 86 centimetres tall and 58 wide, with a very large open middle that a horse's neck fits through; thick dark brown leather roll stuffed with straw, coarse stitching, and on its front two curved ash-wood hames tied together at the top with a leather thong, each with one iron ring at half height; worn, greasy and scuffed. No straps hanging down, no bells",
+  "height": 0.86,
+  "matter": "leather",
+  "weight": 6,
+  "triangles": 5000,
+  "texture": 1024,
+  "stands": false,
+  "hollow": true,
+  "look_in": false,
+  "picture_note": "The camera looks almost straight through the open ring."
+}
